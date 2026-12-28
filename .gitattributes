@@ -1,0 +1,6 @@
+# The old files added in 2026 are kept byte for byte: git must not change line ends in them
+history/** -text
+releases/1995-12-21_KREUZER-DREAMG/** -text
+releases/1996-07-27_dreambas.zip/** -text
+releases/2002-07-05_-dreamg/** -text
+releases/2006-10-09_basstuff-DreamBas/** -text
