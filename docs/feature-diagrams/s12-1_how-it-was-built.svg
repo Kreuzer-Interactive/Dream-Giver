@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s12-1_how-it-was-built-t">
+<title id="s12-1_how-it-was-built-t">How it was built (Step 12 · 21 Dec 1995 · ARUNNER.EXE)</title>
+<defs>
+<marker id="s12-1_how-it-was-built-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s12-1_how-it-was-built-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s12-1_how-it-was-built-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s12-1_how-it-was-built-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">How it was built</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 12 · 21 Dec 1995 · ARUNNER.EXE</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s12-1_how-it-was-built-c)">
+<rect x="8.5" y="6.5" width="74" height="20" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="45" y="19.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">LOGO.BAS</text>
+<rect x="108.5" y="6.5" width="74" height="20" rx="3" fill="#eef0fa" stroke="#9a958b"/>
+<text x="145" y="19.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">LOGO.OBJ</text>
+<line x1="82" y1="16" x2="106" y2="16" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s12-1_how-it-was-built-aB)"/>
+<text x="186" y="19" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" fill="#5b564e" text-anchor="start">20:30</text>
+<line x1="182" y1="16" x2="226" y2="70" stroke="#8a5a00" stroke-width=".8"/>
+<rect x="8.5" y="32.5" width="74" height="20" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="45" y="45.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">INTRO.BAS</text>
+<rect x="108.5" y="32.5" width="74" height="20" rx="3" fill="#eef0fa" stroke="#9a958b"/>
+<text x="145" y="45.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">INTRO.OBJ</text>
+<line x1="82" y1="42" x2="106" y2="42" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s12-1_how-it-was-built-aB)"/>
+<text x="186" y="45" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" fill="#5b564e" text-anchor="start">20:29</text>
+<line x1="182" y1="42" x2="226" y2="70" stroke="#8a5a00" stroke-width=".8"/>
+<rect x="8.5" y="58.5" width="74" height="20" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="45" y="71.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">ENDING.BAS</text>
+<rect x="108.5" y="58.5" width="74" height="20" rx="3" fill="#eef0fa" stroke="#9a958b"/>
+<text x="145" y="71.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">ENDING.OBJ</text>
+<line x1="82" y1="68" x2="106" y2="68" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s12-1_how-it-was-built-aB)"/>
+<text x="186" y="71" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" fill="#5b564e" text-anchor="start">20:30</text>
+<line x1="182" y1="68" x2="226" y2="70" stroke="#8a5a00" stroke-width=".8"/>
+<rect x="8.5" y="84.5" width="74" height="20" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="45" y="97.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">HINT.BAS</text>
+<rect x="108.5" y="84.5" width="74" height="20" rx="3" fill="#eef0fa" stroke="#9a958b"/>
+<text x="145" y="97.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">HINT.OBJ</text>
+<line x1="82" y1="94" x2="106" y2="94" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s12-1_how-it-was-built-aB)"/>
+<text x="186" y="97" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" fill="#5b564e" text-anchor="start">20:29</text>
+<line x1="182" y1="94" x2="226" y2="70" stroke="#8a5a00" stroke-width=".8"/>
+<rect x="8.5" y="110.5" width="74" height="20" rx="3" fill="#fbeeee" stroke="#9a958b"/>
+<text x="45" y="123.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">ARUNNER.BAS</text>
+<rect x="108.5" y="110.5" width="74" height="20" rx="3" fill="#eef0fa" stroke="#9a958b"/>
+<text x="145" y="123.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">ARUNNER.OBJ</text>
+<line x1="82" y1="120" x2="106" y2="120" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s12-1_how-it-was-built-aB)"/>
+<text x="186" y="123" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" fill="#5b564e" text-anchor="start">20:29</text>
+<line x1="182" y1="120" x2="226" y2="70" stroke="#8a5a00" stroke-width=".8"/>
+<rect x="226.5" y="50.5" width="86" height="40" rx="3" fill="#f3f8ee" stroke="#9a958b"/>
+<text x="269" y="62" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#2a2723" text-anchor="middle">ARUNNER.EXE</text>
+<text x="269" y="73" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">20:37</text>
+<text x="269" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">142,594 bytes</text>
+<text x="94" y="144" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#8a5a00" text-anchor="middle">BC</text>
+<text x="240" y="106" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#8a5a00" text-anchor="start">LINK /EX, with</text>
+<text x="240" y="118" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#8a5a00" text-anchor="start">BCOM45.LIB</text>
+<text x="240" y="130" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#8a5a00" text-anchor="start">and QB.LIB</text>
+<text x="8" y="164" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">Done again here: the five object files, linked in the order</text>
+<text x="8" y="177" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">ARUNNER, HINT, INTRO, ENDING, LOGO, give this EXE byte for byte.</text>
+<text x="8" y="192" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#a01818" text-anchor="start">Four of them come out of the sources of 30 Apr 1995. One does not.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The game people played is one</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">file made on the evening of</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">21 Dec 1995 with the compiler</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">and linker of QuickBASIC 4.5.</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The object files were packed with</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the sources three minutes after</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">they were made, so they survive.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Times are those of 21 Dec 1995 on the files. Compiling again in scratch gave object files of the same sizes for the four.</text>
+</svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 268" width="660" height="268" role="img" aria-labelledby="s06-4_shutters-t">
+<title id="s06-4_shutters-t">Shutters (Step 6 · 5 Oct 1994 · INTRO.BAS)</title>
+<defs>
+<marker id="s06-4_shutters-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s06-4_shutters-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s06-4_shutters-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s06-4_shutters-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="267" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Shutters</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 6 · 5 Oct 1994 · INTRO.BAS</text>
+<rect x="16" y="50" width="328" height="208" rx="4" fill="#2b2c36"/>
+<rect x="20" y="54" width="320" height="200" fill="#0b0c14"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s06-4_shutters-c)">
+<rect x="1" y="10" width="320" height="191" fill="#000000" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="6.3" y="13.65" width="309.4" height="183.7" fill="#141420" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="11.6" y="17.3" width="298.8" height="176.4" fill="#242430" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="16.9" y="20.95" width="288.2" height="169.1" fill="#343440" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="22.2" y="24.6" width="277.6" height="161.8" fill="#444450" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="27.5" y="28.25" width="267" height="154.5" fill="#555561" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="32.8" y="31.9" width="256.4" height="147.2" fill="#656571" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="38.1" y="35.55" width="245.8" height="139.9" fill="#757581" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="43.4" y="39.2" width="235.2" height="132.6" fill="#858591" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="48.7" y="42.85" width="224.6" height="125.3" fill="#9595a1" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="54" y="46.5" width="214" height="118" fill="#aeaeba" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="59.3" y="50.15" width="203.4" height="110.7" fill="#c6c6d2" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="64.6" y="53.8" width="192.8" height="103.4" fill="#e6e6f2" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="69.9" y="57.45" width="182.2" height="96.1" fill="#fafafa" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="73" y="56" width="179" height="99" fill="#10142a" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="73" y="118" width="179" height="37" fill="#141c40" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="110.5" y="70.5" width="40" height="48" fill="none" fill-opacity="1" stroke="#55617d" stroke-width="1.2" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="56.5" x2="251.5" y2="56.5" stroke="#141420" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="154.5" x2="251.5" y2="154.5" stroke="#141420" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="57.5" x2="251.5" y2="57.5" stroke="#141420" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="153.5" x2="251.5" y2="153.5" stroke="#141420" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="58.5" x2="251.5" y2="58.5" stroke="#141420" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="152.5" x2="251.5" y2="152.5" stroke="#141420" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="59.5" x2="251.5" y2="59.5" stroke="#242430" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="151.5" x2="251.5" y2="151.5" stroke="#242430" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="60.5" x2="251.5" y2="60.5" stroke="#242430" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="150.5" x2="251.5" y2="150.5" stroke="#242430" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="61.5" x2="251.5" y2="61.5" stroke="#242430" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="149.5" x2="251.5" y2="149.5" stroke="#242430" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="62.5" x2="251.5" y2="62.5" stroke="#242430" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="148.5" x2="251.5" y2="148.5" stroke="#242430" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="63.5" x2="251.5" y2="63.5" stroke="#343440" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="147.5" x2="251.5" y2="147.5" stroke="#343440" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="64.5" x2="251.5" y2="64.5" stroke="#343440" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="146.5" x2="251.5" y2="146.5" stroke="#343440" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="65.5" x2="251.5" y2="65.5" stroke="#343440" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="145.5" x2="251.5" y2="145.5" stroke="#343440" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="66.5" x2="251.5" y2="66.5" stroke="#343440" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="144.5" x2="251.5" y2="144.5" stroke="#343440" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="67.5" x2="251.5" y2="67.5" stroke="#444450" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="143.5" x2="251.5" y2="143.5" stroke="#444450" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="68.5" x2="251.5" y2="68.5" stroke="#444450" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="142.5" x2="251.5" y2="142.5" stroke="#444450" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="69.5" x2="251.5" y2="69.5" stroke="#444450" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="141.5" x2="251.5" y2="141.5" stroke="#444450" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="70.5" x2="251.5" y2="70.5" stroke="#444450" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="140.5" x2="251.5" y2="140.5" stroke="#444450" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="71.5" x2="251.5" y2="71.5" stroke="#555561" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="139.5" x2="251.5" y2="139.5" stroke="#555561" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="72.5" x2="251.5" y2="72.5" stroke="#555561" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="138.5" x2="251.5" y2="138.5" stroke="#555561" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="73.5" x2="251.5" y2="73.5" stroke="#555561" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="137.5" x2="251.5" y2="137.5" stroke="#555561" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="74.5" x2="251.5" y2="74.5" stroke="#555561" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="136.5" x2="251.5" y2="136.5" stroke="#555561" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="75.5" x2="251.5" y2="75.5" stroke="#656571" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="135.5" x2="251.5" y2="135.5" stroke="#656571" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="76.5" x2="251.5" y2="76.5" stroke="#656571" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="134.5" x2="251.5" y2="134.5" stroke="#656571" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="77.5" x2="251.5" y2="77.5" stroke="#656571" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="133.5" x2="251.5" y2="133.5" stroke="#656571" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="78.5" x2="251.5" y2="78.5" stroke="#656571" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="132.5" x2="251.5" y2="132.5" stroke="#656571" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="79.5" x2="251.5" y2="79.5" stroke="#757581" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="131.5" x2="251.5" y2="131.5" stroke="#757581" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="80.5" x2="251.5" y2="80.5" stroke="#757581" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="130.5" x2="251.5" y2="130.5" stroke="#757581" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="81.5" x2="251.5" y2="81.5" stroke="#757581" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="129.5" x2="251.5" y2="129.5" stroke="#757581" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="82.5" x2="251.5" y2="82.5" stroke="#757581" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="128.5" x2="251.5" y2="128.5" stroke="#757581" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="83.5" x2="251.5" y2="83.5" stroke="#858591" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="127.5" x2="251.5" y2="127.5" stroke="#858591" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="84.5" x2="251.5" y2="84.5" stroke="#858591" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="126.5" x2="251.5" y2="126.5" stroke="#858591" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="85.5" x2="251.5" y2="85.5" stroke="#858591" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="73.5" y1="125.5" x2="251.5" y2="125.5" stroke="#858591" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="60" y1="60" x2="60" y2="84" stroke="#ffcf5c" stroke-width="1.2" marker-end="url(#s06-4_shutters-aA)"/>
+<line x1="60" y1="150" x2="60" y2="126" stroke="#ffcf5c" stroke-width="1.2" marker-end="url(#s06-4_shutters-aA)"/>
+<text x="8" y="76" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#ffcf5c" text-anchor="start">down</text>
+<text x="8" y="142" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#ffcf5c" text-anchor="start">up</text>
+<text x="162" y="176" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">fifty lines from the top and fifty from the bottom</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Between two scenes the picture is</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">covered line by line from the top</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">and from the bottom at once, with</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">a rising buzz. The two meet in the</text>
+<text x="362" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">middle.</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The lines get lighter as they go.</text>
+</svg>

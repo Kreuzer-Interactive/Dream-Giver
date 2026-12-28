@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s16-4_prev-a-preview-t">
+<title id="s16-4_prev-a-preview-t">PREV.BAS: a preview (PREV.BAS · 24 Sep 1994)</title>
+<defs>
+<marker id="s16-4_prev-a-preview-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s16-4_prev-a-preview-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s16-4_prev-a-preview-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s16-4_prev-a-preview-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">PREV.BAS: a preview</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">PREV.BAS · 24 Sep 1994</text>
+<rect x="16" y="50" width="328" height="208" rx="4" fill="#2b2c36"/>
+<rect x="20" y="54" width="320" height="200" fill="#0b0c14"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s16-4_prev-a-preview-c)">
+<rect x="1" y="10" width="320" height="191" fill="#000000" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="6.3" y="13.65" width="309.4" height="183.7" fill="#141420" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="11.6" y="17.3" width="298.8" height="176.4" fill="#242430" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="16.9" y="20.95" width="288.2" height="169.1" fill="#343440" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="22.2" y="24.6" width="277.6" height="161.8" fill="#444450" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="27.5" y="28.25" width="267" height="154.5" fill="#555561" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="32.8" y="31.9" width="256.4" height="147.2" fill="#656571" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="38.1" y="35.55" width="245.8" height="139.9" fill="#757581" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="43.4" y="39.2" width="235.2" height="132.6" fill="#858591" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="48.7" y="42.85" width="224.6" height="125.3" fill="#9595a1" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="54" y="46.5" width="214" height="118" fill="#aeaeba" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="59.3" y="50.15" width="203.4" height="110.7" fill="#c6c6d2" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="64.6" y="53.8" width="192.8" height="103.4" fill="#e6e6f2" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="69.9" y="57.45" width="182.2" height="96.1" fill="#fafafa" fill-opacity="1" shape-rendering="crispEdges"/>
+<text x="128" y="6.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#04aa18" textLength="56" lengthAdjust="spacingAndGlyphs" xml:space="preserve">PREVIEW</text>
+<rect x="60" y="53" width="199" height="99" fill="#10142a" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="60" y="115" width="179" height="37" fill="#141c40" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="100.5" y="70.5" width="40" height="45" fill="none" fill-opacity="1" stroke="#55617d" stroke-width="1.2" shape-rendering="crispEdges"/>
+<rect x="239" y="53" width="20" height="19" fill="#2a3c8a" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="239" y="73" width="20" height="19" fill="#2a3c8a" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="239" y="93" width="20" height="19" fill="#2a3c8a" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="239" y="113" width="20" height="19" fill="#2a3c8a" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="239" y="133" width="20" height="19" fill="#2a3c8a" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="60.5" y="53.5" width="198" height="98" fill="none" fill-opacity="1" stroke="#ffcf5c" stroke-width="0.8" stroke-dasharray="3 2" shape-rendering="crispEdges"/>
+<line x1="240.5" y1="100.5" x2="200" y2="96" stroke="#ffcf5c" stroke-width="0.7"/>
+<circle cx="240.5" cy="100.5" r="1.4" fill="#ffcf5c"/>
+<text x="196" y="92" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="end">the cells show:</text>
+<text x="196" y="104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="end">nothing cuts them off</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Fifteen room pictures in turn, on</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the intro&#x27;s grey ground, under the</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">word PREVIEW.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Sixteen notes time each picture</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">and get shorter every time, so the</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">show speeds up. After about 25</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">pictures: the title, a low note.</text>
+<text x="362" y="187" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">No keys. It reads the game&#x27;s own</text>
+<text x="362" y="202" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">pictures and colour file.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Seen in the run: over in twelve seconds, ending on the title. Every picture it names is a room of Dream Giver.</text>
+</svg>

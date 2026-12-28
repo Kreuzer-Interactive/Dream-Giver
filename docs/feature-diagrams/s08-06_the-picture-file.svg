@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s08-06_the-picture-file-t">
+<title id="s08-06_the-picture-file-t">The picture file (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-06_the-picture-file-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-06_the-picture-file-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-06_the-picture-file-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-06_the-picture-file-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">The picture file</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-06_the-picture-file-c)">
+<rect x="14" y="22" width="268.65" height="133.65" fill="#10142a" stroke="#55596e"/>
+<rect x="14" y="105.7" width="241.65" height="49.95" fill="#1c2244"/>
+<line x1="255.65" y1="22" x2="255.65" y2="155.65" stroke="#8a5a00" stroke-dasharray="3 2"/>
+<rect x="257" y="22" width="25.65" height="24.3" fill="#2a3c8a" stroke="#8f93a8" stroke-width=".7"/>
+<text x="269.825" y="39.55" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8e6df" text-anchor="middle">1</text>
+<rect x="257" y="47.65" width="25.65" height="25.65" fill="#2a3c8a" stroke="#8f93a8" stroke-width=".7"/>
+<text x="269.825" y="65.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8e6df" text-anchor="middle">2</text>
+<rect x="257" y="74.65" width="25.65" height="25.65" fill="#2a3c8a" stroke="#8f93a8" stroke-width=".7"/>
+<text x="269.825" y="92.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8e6df" text-anchor="middle">3</text>
+<rect x="257" y="101.65" width="25.65" height="25.65" fill="#2a3c8a" stroke="#8f93a8" stroke-width=".7"/>
+<text x="269.825" y="119.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8e6df" text-anchor="middle">4</text>
+<rect x="257" y="128.65" width="25.65" height="25.65" fill="#2a3c8a" stroke="#8f93a8" stroke-width=".7"/>
+<text x="269.825" y="146.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#e8e6df" text-anchor="middle">5</text>
+<text x="135.5" y="89.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#8a5a00" text-anchor="middle">the picture: 179 by 99</text>
+<text x="14" y="16" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">199 dots across</text>
+<text x="286.65" y="89.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">99</text>
+<text x="14" y="172" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">right edge: five cells, 19 dots wide, the first 18 high, the</text>
+<text x="14" y="185" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">others 19</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">A room picture is 20,207 bytes: the</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">picture and, down its right edge,</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">five small pieces called cells.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">On loading, the whole block is put</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">at 5,5. For a moment the cells lie</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">over the icons. The program takes</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">them off the screen into five</text>
+<text x="362" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">small pictures of their own and</text>
+<text x="362" y="195" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">puts the icons back.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">The cells are the animation of the room, and its changes: see the next two diagrams.</text>
+</svg>

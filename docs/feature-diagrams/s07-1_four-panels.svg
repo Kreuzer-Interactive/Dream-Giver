@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s07-1_four-panels-t">
+<title id="s07-1_four-panels-t">Four panels (Step 7 · 6 Oct 1994 · END.BAS)</title>
+<defs>
+<marker id="s07-1_four-panels-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s07-1_four-panels-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s07-1_four-panels-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s07-1_four-panels-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Four panels</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 7 · 6 Oct 1994 · END.BAS</text>
+<rect x="16" y="50" width="328" height="208" rx="4" fill="#2b2c36"/>
+<rect x="20" y="54" width="320" height="200" fill="#0b0c14"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s07-1_four-panels-c)">
+<rect x="0" y="0" width="173" height="103" fill="#3a2440" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="0.5" y="0.5" width="172" height="102" fill="none" fill-opacity="1" stroke="#8f93a8" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="160" y="0" width="160" height="103" fill="#402a1c" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="160.5" y="0.5" width="159" height="102" fill="none" fill-opacity="1" stroke="#8f93a8" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="0" y="100" width="173" height="100" fill="#1c3a40" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="0.5" y="100.5" width="172" height="99" fill="none" fill-opacity="1" stroke="#8f93a8" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="160" y="100" width="160" height="100" fill="#40241c" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="160.5" y="100.5" width="159" height="99" fill="none" fill-opacity="1" stroke="#8f93a8" stroke-width="1" shape-rendering="crispEdges"/>
+<text x="78" y="47" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#ffcf5c" text-anchor="middle" font-weight="700">panel 1</text>
+<text x="78" y="61" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">END2.PIC</text>
+<text x="247.5" y="47" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#ffcf5c" text-anchor="middle" font-weight="700">panel 2</text>
+<text x="247.5" y="61" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">END2.PIC</text>
+<text x="78" y="145.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#ffcf5c" text-anchor="middle" font-weight="700">panel 3</text>
+<text x="78" y="159.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">END3.PIC</text>
+<text x="247.5" y="145.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#ffcf5c" text-anchor="middle" font-weight="700">panel 4</text>
+<text x="247.5" y="159.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">END4.PIC</text>
+<line x1="60" y1="60" x2="12" y2="12" stroke="#ffcf5c" stroke-width="1.2" marker-end="url(#s07-1_four-panels-aA)"/>
+<line x1="240" y1="62" x2="240" y2="14" stroke="#ffcf5c" stroke-width="1.2" marker-end="url(#s07-1_four-panels-aA)"/>
+<line x1="62" y1="150" x2="14" y2="150" stroke="#ffcf5c" stroke-width="1.2" marker-end="url(#s07-1_four-panels-aA)"/>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The ending is a page of four</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">pictures. Each slides to its place</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">from the middle of the screen: the</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">first up and left, the second up,</text>
+<text x="362" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the third left. The fourth is simply</text>
+<text x="362" y="143" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">put down.</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">In this save the first two panels</text>
+<text x="362" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">are the same picture.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">END1.PIC is dated 9 Oct 1994, three days after this save. Seen in the run: two alike. Set right by 12 Oct 1994.</text>
+</svg>

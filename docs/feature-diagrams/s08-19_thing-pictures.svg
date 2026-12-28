@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s08-19_thing-pictures-t">
+<title id="s08-19_thing-pictures-t">Thing pictures (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-19_thing-pictures-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-19_thing-pictures-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-19_thing-pictures-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-19_thing-pictures-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Thing pictures</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-19_thing-pictures-c)">
+<rect x="12" y="26" width="160.2" height="138.6" fill="#444450" stroke="#55596e"/>
+<rect x="13.8" y="27.8" width="48.6" height="30.6" fill="#757581" stroke="#9595a1" stroke-width="0.6"/>
+<text x="38.1" y="46.7" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#e8e6df" text-anchor="middle">00</text>
+<rect x="66" y="27.8" width="48.6" height="30.6" fill="#757581" stroke="#9595a1" stroke-width="0.6"/>
+<text x="90.3" y="46.7" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#e8e6df" text-anchor="middle">01</text>
+<rect x="118.2" y="27.8" width="48.6" height="30.6" fill="#757581" stroke="#9595a1" stroke-width="0.6"/>
+<text x="142.5" y="46.7" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#e8e6df" text-anchor="middle">02</text>
+<rect x="13.8" y="62" width="48.6" height="30.6" fill="#757581" stroke="#9595a1" stroke-width="0.6"/>
+<text x="38.1" y="80.9" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#e8e6df" text-anchor="middle">10</text>
+<rect x="66" y="62" width="48.6" height="30.6" fill="#757581" stroke="#9595a1" stroke-width="0.6"/>
+<text x="90.3" y="80.9" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#e8e6df" text-anchor="middle">11</text>
+<rect x="118.2" y="62" width="48.6" height="30.6" fill="#757581" stroke="#9595a1" stroke-width="0.6"/>
+<text x="142.5" y="80.9" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#e8e6df" text-anchor="middle">12</text>
+<rect x="13.8" y="96.2" width="48.6" height="30.6" fill="#757581" stroke="#9595a1" stroke-width="0.6"/>
+<text x="38.1" y="115.1" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#e8e6df" text-anchor="middle">20</text>
+<rect x="66" y="96.2" width="48.6" height="30.6" fill="#757581" stroke="#9595a1" stroke-width="0.6"/>
+<text x="90.3" y="115.1" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#e8e6df" text-anchor="middle">21</text>
+<rect x="118.2" y="96.2" width="48.6" height="30.6" fill="#757581" stroke="#ffcf5c" stroke-width="1.6"/>
+<text x="142.5" y="115.1" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#ffe9a0" text-anchor="middle">22</text>
+<rect x="13.8" y="130.4" width="48.6" height="30.6" fill="#757581" stroke="#9595a1" stroke-width="0.6"/>
+<text x="38.1" y="149.3" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#e8e6df" text-anchor="middle">30</text>
+<rect x="66" y="130.4" width="48.6" height="30.6" fill="#757581" stroke="#9595a1" stroke-width="0.6"/>
+<text x="90.3" y="149.3" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#e8e6df" text-anchor="middle">31</text>
+<rect x="118.2" y="130.4" width="48.6" height="30.6" fill="#757581" stroke="#9595a1" stroke-width="0.6"/>
+<text x="142.5" y="149.3" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.5" font-weight="700" fill="#e8e6df" text-anchor="middle">32</text>
+<text x="12" y="18" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">INVENB.PIC: 89 by 77 dots, 12 pictures</text>
+<text x="186" y="60" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="15" font-weight="700" fill="#2a2723">i 2 2 invenb</text>
+<line x1="190.5" y1="66.5" x2="190.5" y2="76.5" stroke="#8a5a00" stroke-width="0.8" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="190" y="86" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#8a5a00" text-anchor="middle">thing</text>
+<line x1="208.5" y1="66.5" x2="208.5" y2="90.5" stroke="#8a5a00" stroke-width="0.8" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="208" y="100" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#8a5a00" text-anchor="middle">row</text>
+<line x1="226.5" y1="66.5" x2="226.5" y2="104.5" stroke="#8a5a00" stroke-width="0.8" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="226" y="114" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#8a5a00" text-anchor="middle">place</text>
+<line x1="267.5" y1="66.5" x2="267.5" y2="76.5" stroke="#8a5a00" stroke-width="0.8" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="267" y="86" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#8a5a00" text-anchor="middle">sheet</text>
+<text x="186" y="138" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">rows 0 to 3, places 0 to 2</text>
+<text x="186" y="156" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">five sheets: INVENA, B, C,</text>
+<text x="186" y="168" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">D and W</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The picture of a thing is named in</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the extra word of the special that</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">gives it: which sheet, which row,</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">which place.</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The sheet is put on the compass</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">for an instant and the one picture</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">cut out of it.</text>
+<text x="362" y="187" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The room files name 55 pictures.</text>
+<text x="362" y="202" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The stick is a 56th.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">The code shown is the name card of the first room. The sheets were drawn in BACK3.BAS, a copy of the room editor.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s08-08_cells-that-stay-t">
+<title id="s08-08_cells-that-stay-t">Cells that stay, come and go (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-08_cells-that-stay-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-08_cells-that-stay-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-08_cells-that-stay-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-08_cells-that-stay-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Cells that stay, come and go</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-08_cells-that-stay-c)">
+<rect x="10.5" y="14.5" width="20" height="20" fill="#2a3c8a" stroke="#55596e"/>
+<text x="38" y="23" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#2a2723" text-anchor="start" font-weight="700">A thing lying in the room</text>
+<text x="38" y="36" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">WARE1, cell 1, time 0.1: a screwdriver on the floor.</text>
+<text x="38" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">Once it is taken the program gives the cell the time -1.</text>
+<rect x="10.5" y="60.5" width="20" height="20" fill="#2a3c8a" stroke="#55596e"/>
+<text x="38" y="69" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#2a2723" text-anchor="start" font-weight="700">A change that stays</text>
+<text x="38" y="82" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">SUB3, special 8: the extra word is s5. Cell 5 gets the</text>
+<text x="38" y="94" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">time 0 and the round starts again: it is there for good.</text>
+<rect x="10.5" y="106.5" width="20" height="20" fill="#2a3c8a" stroke="#55596e"/>
+<text x="38" y="115" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#2a2723" text-anchor="start" font-weight="700">A flash</text>
+<text x="38" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">DREMDRK, special 16: the extra word is x1. Cell 1 is</text>
+<text x="38" y="140" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">shown for a tenth of a second, then the clean picture.</text>
+<rect x="10.5" y="152.5" width="20" height="20" fill="#2a3c8a" stroke="#55596e"/>
+<text x="38" y="161" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#2a2723" text-anchor="start" font-weight="700">A whole other view</text>
+<text x="38" y="174" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">APAR4, the lift: all five cells have the time -0.1 and are</text>
+<text x="38" y="186" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">put on together to show the upper floor.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The same five cells also carry</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">what changes in a room.</text>
+<text x="362" y="105" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">A special can switch a cell on.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The program switches some off</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">by room name and switch number,</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">line by line: the rooms are data,</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">but these few cases are written</text>
+<text x="362" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">into the program itself.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Times and extra words are from the room files. The lift was seen in a run: a green door where a sign had been.</text>
+</svg>

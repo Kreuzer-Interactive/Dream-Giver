@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s11-07_error-numbers-t">
+<title id="s11-07_error-numbers-t">Numbers on the error screen (Step 11 · 30 Apr 1995 · five programs)</title>
+<defs>
+<marker id="s11-07_error-numbers-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s11-07_error-numbers-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s11-07_error-numbers-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s11-07_error-numbers-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Numbers on the error screen</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 11 · 30 Apr 1995 · five programs</text>
+<rect x="16" y="50" width="328" height="208" rx="4" fill="#2b2c36"/>
+<rect x="20" y="54" width="320" height="200" fill="#0b0c14"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s11-07_error-numbers-c)">
+<text x="8" y="22" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.6" font-weight="700" fill="#e8e6df" text-anchor="start" xml:space="preserve">There has been an error. Dream giver terminated.</text>
+<text x="8" y="36" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.2" font-weight="700" fill="#e8e6df" text-anchor="start" xml:space="preserve">#             53            910           10 Hit a key</text>
+<line x1="92.5" y1="40.5" x2="92" y2="62" stroke="#ffcf5c" stroke-width="0.7"/>
+<circle cx="92.5" cy="40.5" r="1.4" fill="#ffcf5c"/>
+<text x="92" y="76" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">which error</text>
+<line x1="166.5" y1="40.5" x2="166" y2="62" stroke="#ffcf5c" stroke-width="0.7"/>
+<circle cx="166.5" cy="40.5" r="1.4" fill="#ffcf5c"/>
+<text x="166" y="76" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">at which line</text>
+<line x1="236.5" y1="40.5" x2="236" y2="62" stroke="#ffcf5c" stroke-width="0.7"/>
+<circle cx="236.5" cy="40.5" r="1.4" fill="#ffcf5c"/>
+<text x="236" y="76" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">a counter</text>
+<text x="8" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">53 is File not found. 910 is the line that opens a room file:</text>
+<text x="8" y="134" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">the lines of the room loader were numbered 910 to 916</text>
+<text x="8" y="148" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">so that this screen could say where it failed</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The error screen of November</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">now tells what went wrong, in</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">BASIC&#x27;s own numbers.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Seen in the compiled game with one room file taken away in a scratch copy.</text>
+</svg>

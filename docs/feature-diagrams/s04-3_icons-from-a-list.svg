@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s04-3_icons-from-a-list-t">
+<title id="s04-3_icons-from-a-list-t">Icons from a list of numbers (Step 4 · 5 May 1994 · RUNNER.BAS)</title>
+<defs>
+<marker id="s04-3_icons-from-a-list-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s04-3_icons-from-a-list-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s04-3_icons-from-a-list-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s04-3_icons-from-a-list-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Icons from a list of numbers</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 4 · 5 May 1994 · RUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s04-3_icons-from-a-list-c)">
+<path d="M10.5 10.5 h122 l10 10 v98 h-132 z" fill="#ffffff" stroke="#9a958b" stroke-width="1"/>
+<path d="M132.5 10.5 v10 h10" fill="none" stroke="#9a958b" stroke-width="1"/>
+<text x="16" y="23" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="10" font-weight="700" fill="#2a2723">CURSOR.PCT</text>
+<text x="16" y="37" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">168,168,168,168,168</text>
+<text x="16" y="48.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">21,21,21,21,21</text>
+<text x="16" y="60" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">31868,31868,31868,...</text>
+<text x="16" y="71.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">31868,31868,31868,...</text>
+<text x="16" y="83" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">...  251 lines</text>
+<text x="12" y="132" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">five numbers a line: one for each icon</text>
+<text x="12" y="145" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">line 1: the width (21 dots, times 8)</text>
+<text x="12" y="158" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">line 2: the height (21 dots)</text>
+<text x="12" y="171" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">the rest: the dots, two to a number</text>
+<line x1="146" y1="60" x2="196" y2="60" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s04-3_icons-from-a-list-aB)"/>
+<rect x="200.5" y="8.5" width="34" height="112" fill="#0b0c14" stroke="#55596e"/>
+<rect x="206.5" y="12.5" width="22" height="20" fill="#3c3c20" stroke="#55552c"/>
+<ellipse cx="217.5" cy="22.5" rx="9" ry="4" fill="#0404ca" stroke="#e6e6f2" stroke-width="1"/>
+<ellipse cx="217.5" cy="22.5" rx="2" ry="2" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="240" y="26" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">189,4</text>
+<rect x="206.5" y="33.5" width="22" height="20" fill="#3c3c20" stroke="#55552c"/>
+<rect x="209" y="41" width="12" height="5" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="220" y="40" width="6" height="3" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="220" y="44" width="5" height="2" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<text x="240" y="47" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">189,24</text>
+<rect x="206.5" y="54.5" width="22" height="20" fill="#3c3c20" stroke="#55552c"/>
+<rect x="211" y="62" width="14" height="6" fill="#e6d6a1" fill-opacity="1" shape-rendering="crispEdges"/>
+<line x1="211.5" y1="62.5" x2="224.5" y2="62.5" stroke="#aa6130" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<rect x="217" y="60" width="2" height="3" fill="#da0418" fill-opacity="1" shape-rendering="crispEdges"/>
+<text x="240" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">189,44</text>
+<rect x="206.5" y="75.5" width="22" height="20" fill="#3c3c20" stroke="#55552c"/>
+<rect x="208" y="83" width="11" height="5" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="218" y="84" width="6" height="2" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<line x1="224.5" y1="85.5" x2="227.5" y2="85.5" stroke="#18c6c6" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="240" y="89" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">189,64</text>
+<rect x="206.5" y="96.5" width="22" height="20" fill="#3c3c20" stroke="#55552c"/>
+<rect x="208" y="105" width="20" height="2" fill="#18c6c6" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="213" y="103" width="10" height="6" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<text x="240" y="110" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">189,84</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The five icons are read from a text</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">file, as numbers, into five small</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">pictures at once.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">They are put one under another</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">from dot 189,4 down, twenty dots</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">apart.</text>
+<text x="362" y="172" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The later game reads them from</text>
+<text x="362" y="187" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">one picture file, CURSR.PIC, which</text>
+<text x="362" y="202" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">is dated 8 May 1994.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">The lines shown are the first lines of the real CURSOR.PCT, dated 5 May 1994, found beside this save.</text>
+</svg>

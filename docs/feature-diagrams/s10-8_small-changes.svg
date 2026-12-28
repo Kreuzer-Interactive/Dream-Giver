@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s10-8_small-changes-t">
+<title id="s10-8_small-changes-t">Small changes (Step 10 · 21 Nov 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s10-8_small-changes-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s10-8_small-changes-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s10-8_small-changes-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s10-8_small-changes-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Small changes</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 10 · 21 Nov 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s10-8_small-changes-c)">
+<text x="10" y="18" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">the arrow</text>
+<text x="104" y="18" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">starts in the top left corner, now on purpose</text>
+<line x1="10.5" y1="24.5" x2="310.5" y2="24.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="36" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">key q</text>
+<text x="104" y="36" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">gone: it stopped the program</text>
+<line x1="10.5" y1="42.5" x2="310.5" y2="42.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="54" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">joystick</text>
+<text x="104" y="54" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">a third button steps to the next icon</text>
+<line x1="10.5" y1="60.5" x2="310.5" y2="60.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="72" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">a thing used up</text>
+<text x="104" y="72" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">no longer shows again in the room it came from</text>
+<line x1="10.5" y1="78.5" x2="310.5" y2="78.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="90" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">the screwdriver</text>
+<text x="104" y="90" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">is used up once both its jobs are done</text>
+<line x1="10.5" y1="96.5" x2="310.5" y2="96.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="108" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">the X marks</text>
+<text x="104" y="108" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">a jingle when the order is right</text>
+<line x1="10.5" y1="114.5" x2="310.5" y2="114.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="126" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">the head</text>
+<text x="104" y="126" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">speaks at the door of the base too</text>
+<line x1="10.5" y1="132.5" x2="310.5" y2="132.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="144" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">the intercom</text>
+<text x="104" y="144" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">Your the killer becomes You&#x27;re the killer</text>
+<line x1="10.5" y1="150.5" x2="310.5" y2="150.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The file grew from 911 lines to</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">973. Much of the difference is</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">only spelling: every variable A$,</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">D and so on was retyped in small</text>
+<text x="362" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">letters.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the comparison of the two saves. The first was seen in the runs of both.</text>
+</svg>

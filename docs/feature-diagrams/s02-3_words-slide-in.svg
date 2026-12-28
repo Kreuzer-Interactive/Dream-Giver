@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s02-3_words-slide-in-t">
+<title id="s02-3_words-slide-in-t">Words that slide in (Step 2 · 27 Dec 1993 · JOSERH.BAS)</title>
+<defs>
+<marker id="s02-3_words-slide-in-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s02-3_words-slide-in-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s02-3_words-slide-in-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s02-3_words-slide-in-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Words that slide in</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 2 · 27 Dec 1993 · JOSERH.BAS</text>
+<rect x="16" y="50" width="328" height="208" rx="4" fill="#2b2c36"/>
+<rect x="20" y="54" width="320" height="200" fill="#0b0c14"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s02-3_words-slide-in-c)">
+<rect x="2" y="1.7" width="317" height="197.6" fill="#040404" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="6" y="5.1" width="309" height="190.8" fill="#0c0c0c" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="10" y="8.5" width="301" height="184" fill="#141414" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="14" y="11.9" width="293" height="177.2" fill="#1c1c1c" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="18" y="15.3" width="285" height="170.4" fill="#252525" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="22" y="18.7" width="277" height="163.6" fill="#2d2d2d" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="26" y="22.1" width="269" height="156.8" fill="#353535" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="30" y="25.5" width="261" height="150" fill="#3d3d3d" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="34" y="28.9" width="253" height="143.2" fill="#454545" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="38" y="32.3" width="245" height="136.4" fill="#4e4e4e" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="42" y="35.7" width="237" height="129.6" fill="#565656" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="46" y="39.1" width="229" height="122.8" fill="#5e5e5e" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="50" y="42.5" width="221" height="116" fill="#666666" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="54" y="45.9" width="213" height="109.2" fill="#6f6f6f" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="58" y="49.3" width="205" height="102.4" fill="#777777" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="62" y="52.7" width="197" height="95.6" fill="#7f7f7f" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="66" y="56.1" width="189" height="88.8" fill="#878787" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="70" y="59.5" width="181" height="82" fill="#8f8f8f" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="74" y="62.9" width="173" height="75.2" fill="#989898" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="78" y="66.3" width="165" height="68.4" fill="#a0a0a0" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="82" y="69.7" width="157" height="61.6" fill="#a8a8a8" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="86" y="73.1" width="149" height="54.8" fill="#b0b0b0" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="90" y="76.5" width="141" height="48" fill="#b9b9b9" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="94" y="79.9" width="133" height="41.2" fill="#c1c1c1" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="98" y="83.3" width="125" height="34.4" fill="#c9c9c9" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="102" y="86.7" width="117" height="27.6" fill="#d1d1d1" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="106" y="90.1" width="109" height="20.8" fill="#d9d9d9" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="110" y="93.5" width="101" height="14" fill="#e2e2e2" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="114" y="96.9" width="93" height="7.2" fill="#eaeaea" fill-opacity="1" shape-rendering="crispEdges"/>
+<g opacity="0.3">
+<text x="6" y="36.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#e8e6df" textLength="56" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Kreuzer</text>
+</g>
+<g opacity="0.65">
+<text x="68" y="36.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#e8e6df" textLength="56" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Kreuzer</text>
+</g>
+<g opacity="1">
+<text x="130" y="36.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#e8e6df" textLength="56" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Kreuzer</text>
+</g>
+<g opacity="0.35">
+<text x="228" y="48.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#e8e6df" textLength="88" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Industries/</text>
+</g>
+<g opacity="1">
+<text x="116" y="48.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#e8e6df" textLength="88" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Industries/</text>
+</g>
+<line x1="10" y1="24" x2="120" y2="24" stroke="#ffcf5c" stroke-width="1.2" marker-end="url(#s02-3_words-slide-in-aA)"/>
+<line x1="312" y1="60" x2="216" y2="60" stroke="#ffcf5c" stroke-width="1.2" marker-end="url(#s02-3_words-slide-in-aA)"/>
+<text x="10" y="16" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">three dots a step</text>
+<text x="312" y="74" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="end">three dots a step</text>
+<text x="20" y="126.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#3c0000" textLength="24" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Pre</text>
+<text x="56" y="126.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#580000" textLength="24" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Pre</text>
+<text x="92" y="126.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#740000" textLength="24" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Pre</text>
+<text x="128" y="126.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#900000" textLength="24" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Pre</text>
+<text x="164" y="126.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#ab0000" textLength="24" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Pre</text>
+<text x="200" y="126.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#c70000" textLength="24" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Pre</text>
+<text x="236" y="126.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#e30000" textLength="24" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Pre</text>
+<text x="272" y="126.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#ff0000" textLength="24" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Pre</text>
+<text x="20" y="142" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">Presents is printed 62 times in the same place,</text>
+<text x="20" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">each time one red brighter</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The words are small pictures taken</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">from the screen at the start. Each</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">step puts the picture down, waits,</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">and puts it down again, which rubs</text>
+<text x="362" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">it out without harming what is</text>
+<text x="362" y="143" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">under it.</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The wait is an empty loop of 150</text>
+<text x="362" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">turns: a pause that depends on how</text>
+<text x="362" y="195" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">fast the computer is.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">At the speed these runs were made at, the whole of this save was over in under half a second.</text>
+</svg>

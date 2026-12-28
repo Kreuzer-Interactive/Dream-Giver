@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s10-3_a-message-in-two-parts-t">
+<title id="s10-3_a-message-in-two-parts-t">A message in two parts (Step 10 · 21 Nov 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s10-3_a-message-in-two-parts-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s10-3_a-message-in-two-parts-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s10-3_a-message-in-two-parts-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s10-3_a-message-in-two-parts-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">A message in two parts</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 10 · 21 Nov 1994 · ARUNNER.BAS</text>
+<rect x="16" y="50" width="328" height="208" rx="4" fill="#2b2c36"/>
+<rect x="20" y="54" width="320" height="200" fill="#0b0c14"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s10-3_a-message-in-two-parts-c)">
+<line x1="160.5" y1="0.5" x2="160.5" y2="199.5" stroke="#ffcf5c" stroke-width="0.7" stroke-linecap="square" stroke-dasharray="3 3" shape-rendering="crispEdges"/>
+<text x="5" y="11" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">first, eleven lines</text>
+<text x="165" y="11" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">after a key, the rest</text>
+<text x="24" y="30.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#04aa18" textLength="80" lengthAdjust="spacingAndGlyphs" xml:space="preserve">You insert</text>
+<text x="24" y="38.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#04aa18" textLength="88" lengthAdjust="spacingAndGlyphs" xml:space="preserve">the cd. The</text>
+<text x="24" y="46.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#049118" textLength="80" lengthAdjust="spacingAndGlyphs" xml:space="preserve">screen now</text>
+<text x="24" y="54.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#049118" textLength="96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">displays the</text>
+<text x="24" y="62.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#047918" textLength="64" lengthAdjust="spacingAndGlyphs" xml:space="preserve">shipping</text>
+<text x="24" y="70.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#047918" textLength="64" lengthAdjust="spacingAndGlyphs" xml:space="preserve">records.</text>
+<text x="24" y="78.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#046118" textLength="72" lengthAdjust="spacingAndGlyphs" xml:space="preserve">There are</text>
+<text x="24" y="86.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#046118" textLength="64" lengthAdjust="spacingAndGlyphs" xml:space="preserve">few that</text>
+<text x="24" y="94.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#045018" textLength="80" lengthAdjust="spacingAndGlyphs" xml:space="preserve">lack auth-</text>
+<text x="24" y="102.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#045018" textLength="72" lengthAdjust="spacingAndGlyphs" xml:space="preserve">orization</text>
+<text x="24" y="110.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#045018" textLength="88" lengthAdjust="spacingAndGlyphs" xml:space="preserve">numbers all</text>
+<text x="184" y="30.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#04aa18" textLength="96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">of which are</text>
+<text x="184" y="38.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#04aa18" textLength="72" lengthAdjust="spacingAndGlyphs" xml:space="preserve">technical</text>
+<text x="184" y="46.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#049118" textLength="72" lengthAdjust="spacingAndGlyphs" xml:space="preserve">equipment</text>
+<text x="184" y="54.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#049118" textLength="56" lengthAdjust="spacingAndGlyphs" xml:space="preserve">and all</text>
+<text x="184" y="62.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#047918" textLength="96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">going to the</text>
+<text x="184" y="70.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#047918" textLength="96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">same address</text>
+<rect x="20.5" y="20.5" width="106" height="96" fill="none" fill-opacity="1" stroke="#4848fa" stroke-width="1" shape-rendering="crispEdges"/>
+<rect x="180.5" y="20.5" width="106" height="96" fill="none" fill-opacity="1" stroke="#4848fa" stroke-width="1" shape-rendering="crispEdges"/>
+<line x1="132" y1="68" x2="174" y2="68" stroke="#ffcf5c" stroke-width="1.2" marker-end="url(#s10-3_a-message-in-two-parts-aA)"/>
+<text x="80" y="140" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">the panel holds 11 lines of 12</text>
+<text x="240" y="140" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">what did not fit</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">A message longer than the active</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">text panel used to be cut off.</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Now the game waits for a key and</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">prints what is left.</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Only two messages in the whole</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">game are that long.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">The words are special 26 of WARE2, 204 letters. Seen in the compiled game, both parts. Both panels are the one panel.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s06-3_four-scenes-t">
+<title id="s06-3_four-scenes-t">Four scenes (Step 6 · 5 Oct 1994 · INTRO.BAS)</title>
+<defs>
+<marker id="s06-3_four-scenes-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s06-3_four-scenes-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s06-3_four-scenes-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s06-3_four-scenes-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Four scenes</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 6 · 5 Oct 1994 · INTRO.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s06-3_four-scenes-c)">
+<rect x="10.5" y="8.5" width="62" height="36" fill="#0b0c14" stroke="#55596e"/>
+<text x="41" y="24" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#e8e6df" text-anchor="middle">INTROCTY</text>
+<text x="41" y="36" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#b9bccb" text-anchor="middle">a city</text>
+<text x="80" y="22" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start">The year is 2667. The earth</text>
+<text x="80" y="34" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start">has been torn apart ...</text>
+<text x="80" y="52" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" fill="#8a5a00" text-anchor="start">shutters close</text>
+<line x1="41" y1="46" x2="41" y2="53" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s06-3_four-scenes-aB)"/>
+<rect x="10.5" y="54.5" width="62" height="36" fill="#0b0c14" stroke="#55596e"/>
+<text x="41" y="70" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#e8e6df" text-anchor="middle">INTROMRG</text>
+<text x="41" y="82" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#b9bccb" text-anchor="middle">a wall of drawers</text>
+<text x="80" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start">A deadly plague is sweeping</text>
+<text x="80" y="80" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start">across the surviving ...</text>
+<text x="80" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" fill="#8a5a00" text-anchor="start">shutters close</text>
+<line x1="41" y1="92" x2="41" y2="99" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s06-3_four-scenes-aB)"/>
+<rect x="10.5" y="100.5" width="62" height="36" fill="#0b0c14" stroke="#55596e"/>
+<text x="41" y="116" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#e8e6df" text-anchor="middle">INTROUSA</text>
+<text x="41" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#b9bccb" text-anchor="middle">a map</text>
+<text x="80" y="114" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start">A series of earthquakes has</text>
+<text x="80" y="126" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start">altered the geography ...</text>
+<text x="80" y="144" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" fill="#8a5a00" text-anchor="start">shutters close</text>
+<line x1="41" y1="138" x2="41" y2="145" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s06-3_four-scenes-aB)"/>
+<rect x="10.5" y="146.5" width="62" height="36" fill="#0b0c14" stroke="#55596e"/>
+<text x="41" y="162" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#e8e6df" text-anchor="middle">INTROSUB</text>
+<text x="41" y="174" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#b9bccb" text-anchor="middle">a subway mouth</text>
+<text x="80" y="160" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start">You have been hired by the</text>
+<text x="80" y="172" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start">crumbling eastern empire ...</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Each scene: a short tune, the</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">picture, the running sentence, and</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">then the picture closes like a pair</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">of shutters.</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The last sentence names the place</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">of the game: the coastal city of</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Topeka.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the source, with the first words of each sentence. All four scenes were seen in the run.</text>
+</svg>

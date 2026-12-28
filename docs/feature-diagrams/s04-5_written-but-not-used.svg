@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s04-5_written-but-not-used-t">
+<title id="s04-5_written-but-not-used-t">Written, but not used yet (Step 4 · 5 May 1994 · RUNNER.BAS)</title>
+<defs>
+<marker id="s04-5_written-but-not-used-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s04-5_written-but-not-used-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s04-5_written-but-not-used-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s04-5_written-but-not-used-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Written, but not used yet</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 4 · 5 May 1994 · RUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s04-5_written-but-not-used-c)">
+<rect x="10.5" y="10.5" width="300" height="132.8" rx="3" fill="#f4f2ec" stroke="#cfcac1"/>
+<text x="15" y="22" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve">890 &#x27; Loads screen&#x27;s push/open/use/look</text>
+<text x="15" y="32.4" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve">OPEN q$ + &quot;.dat&quot; FOR INPUT AS #1</text>
+<text x="15" y="42.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve">FOR i = 1 TO 25</text>
+<text x="15" y="53.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve">INPUT #1, vh$(i)</text>
+<text x="15" y="63.6" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve">NEXT i</text>
+<text x="15" y="74" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve"> FOR i = 1 TO 75</text>
+<text x="15" y="84.4" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve"> INPUT #1, si(i), su(i), sm(i)</text>
+<text x="15" y="94.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve"> NEXT i</text>
+<text x="15" y="105.2" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve"> FOR i = 1 TO 30</text>
+<text x="15" y="115.6" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve"> INPUT #1, tran$(i), mess$(i), KY$(i), BS(i), CS(i), st(i), df$(i)</text>
+<text x="15" y="126" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve"> NEXT i</text>
+<text x="15" y="136.4" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.4" font-weight="400" fill="#5b564e" xml:space="preserve">RETURN</text>
+<text x="12" y="156" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.8" fill="#5b564e" text-anchor="start">A reader for a room file: 25 rows of letters, 75 extra spots,</text>
+<text x="12" y="169" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.8" fill="#5b564e" text-anchor="start">30 specials. No line of the program goes to it.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The part that would make the</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">picture a room is in the file</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">already.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">It reads the same three lists the</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">game reads later, without the</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">timeline, the description and the</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">directions that come first in the</text>
+<text x="362" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">later room file.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">No room file of this shorter kind survives, and no editor that writes one.</text>
+</svg>

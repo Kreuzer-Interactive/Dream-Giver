@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s08-23_the-save-file-t">
+<title id="s08-23_the-save-file-t">A saved game (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-23_the-save-file-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-23_the-save-file-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-23_the-save-file-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-23_the-save-file-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">A saved game</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-23_the-save-file-c)">
+<path d="M8.5 6.5 h294 l10 10 v140 h-304 z" fill="#ffffff" stroke="#9a958b" stroke-width="1"/>
+<path d="M302.5 6.5 v10 h10" fill="none" stroke="#9a958b" stroke-width="1"/>
+<text x="14" y="19" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="10" font-weight="700" fill="#2a2723">SAVEA.DAT   (save 1)</text>
+<text x="14" y="33" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">0,0,0,0,0,83,0,0,0,0,0,0</text>
+<text x="14" y="44.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;i31invenw&quot;,...</text>
+<text x="14" y="56" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">0,0,0,0,0,83,0,0,&quot;&quot;,&quot;&quot;,...</text>
+<text x="14" y="67.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">0,0,0,0,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;</text>
+<text x="14" y="79" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">&quot;sub1&quot;,0,0,0,&quot;&quot;,1</text>
+<text x="14" y="90.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">0,0,0,0,0,0,0,0,0,0</text>
+<text x="14" y="102" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">   ... 16 lines</text>
+<text x="304" y="33" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">the 12 boxes: numbers</text>
+<text x="304" y="45" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">and picture codes</text>
+<text x="304" y="56" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">the boxes of the dream side</text>
+<text x="304" y="79" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">room, dreams begun, subway side</text>
+<text x="304" y="91" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">the switches, ten a line</text>
+<text x="10" y="172" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">Four files, SAVEA to SAVED. Number 83 in box 6 is the Saving Stick.</text>
+<text x="10" y="186" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">A game saved inside a dream is written with the waking side first.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">A saved game is a small text file:</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">what is carried on each side of</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">sleep, where you are, and every</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">switch.</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Loading it clears the screen parts</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">and draws each thing again from</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">its sheet.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">The layout this save writes, from its source: 12 boxes a line. The four save files found are the wider kind of step 10.</text>
+</svg>

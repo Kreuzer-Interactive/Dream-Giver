@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s07-2_dots-over-each-panel-t">
+<title id="s07-2_dots-over-each-panel-t">Dots over each panel (Step 7 · 6 Oct 1994 · END.BAS)</title>
+<defs>
+<marker id="s07-2_dots-over-each-panel-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s07-2_dots-over-each-panel-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s07-2_dots-over-each-panel-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s07-2_dots-over-each-panel-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Dots over each panel</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 7 · 6 Oct 1994 · END.BAS</text>
+<rect x="16" y="50" width="328" height="208" rx="4" fill="#2b2c36"/>
+<rect x="20" y="54" width="320" height="200" fill="#0b0c14"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s07-2_dots-over-each-panel-c)">
+<line x1="160.5" y1="0.5" x2="160.5" y2="199.5" stroke="#ffcf5c" stroke-width="0.7" stroke-linecap="square" stroke-dasharray="3 3" shape-rendering="crispEdges"/>
+<text x="5" y="11" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">a panel as it was put down</text>
+<text x="165" y="11" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">after the sweep</text>
+<rect x="10" y="30" width="70" height="132" fill="#aa6130" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="80" y="30" width="70" height="132" fill="#2a3c8a" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="170" y="30" width="70" height="132" fill="#aa6130" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="240" y="30" width="70" height="132" fill="#2a3c8a" fill-opacity="1" shape-rendering="crispEdges"/>
+<circle cx="185" cy="45" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="185" cy="69" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="185" cy="93" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="185" cy="117" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="185" cy="141" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="209" cy="45" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="209" cy="69" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="209" cy="93" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="209" cy="117" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="209" cy="141" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="233" cy="45" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="233" cy="69" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="233" cy="93" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="233" cy="117" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="233" cy="141" r="12" fill="none" stroke="#aa6130" stroke-width="6"/>
+<circle cx="257" cy="45" r="12" fill="none" stroke="#2a3c8a" stroke-width="6"/>
+<circle cx="257" cy="69" r="12" fill="none" stroke="#2a3c8a" stroke-width="6"/>
+<circle cx="257" cy="93" r="12" fill="none" stroke="#2a3c8a" stroke-width="6"/>
+<circle cx="257" cy="117" r="12" fill="none" stroke="#2a3c8a" stroke-width="6"/>
+<circle cx="257" cy="141" r="12" fill="none" stroke="#2a3c8a" stroke-width="6"/>
+<circle cx="281" cy="45" r="12" fill="none" stroke="#2a3c8a" stroke-width="6"/>
+<circle cx="281" cy="69" r="12" fill="none" stroke="#2a3c8a" stroke-width="6"/>
+<circle cx="281" cy="93" r="12" fill="none" stroke="#2a3c8a" stroke-width="6"/>
+<circle cx="281" cy="117" r="12" fill="none" stroke="#2a3c8a" stroke-width="6"/>
+<circle cx="281" cy="141" r="12" fill="none" stroke="#2a3c8a" stroke-width="6"/>
+<rect x="170.5" y="30.5" width="139" height="131" fill="none" fill-opacity="1" stroke="#0b0c14" stroke-width="2" shape-rendering="crispEdges"/>
+<text x="80" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">two colours meet (magnified)</text>
+<text x="240" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">the same place afterwards</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">When a panel has stood a moment,</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the program goes over it drawing a</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">small circle every four dots, each</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">in the colour found at its middle.</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Flat colour does not change. Edges</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">turn into rows of scallops.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">The same statements as key W of the room editor. INTERCOM.BAS, which drew the panels, had them on 26 Sep 1994.</text>
+</svg>

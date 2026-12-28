@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s07-3_last-words-and-a-pretend-prompt-t">
+<title id="s07-3_last-words-and-a-pretend-prompt-t">Last words and a pretend prompt (Step 7 · 6 Oct 1994 · END.BAS)</title>
+<defs>
+<marker id="s07-3_last-words-and-a-pretend-prompt-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s07-3_last-words-and-a-pretend-prompt-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s07-3_last-words-and-a-pretend-prompt-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s07-3_last-words-and-a-pretend-prompt-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Last words and a pretend prompt</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 7 · 6 Oct 1994 · END.BAS</text>
+<rect x="16" y="50" width="328" height="208" rx="4" fill="#2b2c36"/>
+<rect x="20" y="54" width="320" height="200" fill="#0b0c14"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s07-3_last-words-and-a-pretend-prompt-c)">
+<text x="0" y="6.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#c81818" textLength="312" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Abrahms ran towards the brain his hands</text>
+<text x="0" y="14.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#c81818" textLength="320" lengthAdjust="spacingAndGlyphs" xml:space="preserve">waving as if he thought he could somehow</text>
+<text x="0" y="22.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#c81818" textLength="296" lengthAdjust="spacingAndGlyphs" xml:space="preserve">stop the destruction of his one great</text>
+<text x="0" y="30.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#c81818" textLength="288" lengthAdjust="spacingAndGlyphs" xml:space="preserve">invention by placing himself between</text>
+<text x="0" y="38.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#c81818" textLength="280" lengthAdjust="spacingAndGlyphs" xml:space="preserve">it and the blast. It would not have</text>
+<text x="0" y="46.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#c81818" textLength="24" lengthAdjust="spacingAndGlyphs" xml:space="preserve">...</text>
+<text x="0" y="54.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#c81818" textLength="320" lengthAdjust="spacingAndGlyphs" xml:space="preserve">only afew hours before you hear whirring</text>
+<text x="0" y="62.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#c81818" textLength="304" lengthAdjust="spacingAndGlyphs" xml:space="preserve">of a helicopter. It won&#x27;t be long now.</text>
+<text x="8" y="84" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">seventeen lines; a key, and they fade out</text>
+<line x1="0.5" y1="96.5" x2="319.5" y2="96.5" stroke="#ffcf5c" stroke-width="0.7" stroke-linecap="square" stroke-dasharray="3 3" shape-rendering="crispEdges"/>
+<text x="0" y="118.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#c9c9c9" textLength="120" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C:\JON\EGADRAW&gt;</text>
+<line x1="60.5" y1="122.5" x2="84" y2="140" stroke="#ffcf5c" stroke-width="0.7"/>
+<circle cx="60.5" cy="122.5" r="1.4" fill="#ffcf5c"/>
+<text x="88" y="144" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">not DOS: printed by the program,</text>
+<text x="88" y="157" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">fading in from dark grey to white</text>
+<text x="8" y="186" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="start">then the program ends and the real prompt follows</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">After the panels, a key brings a</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">page of text in one colour. Another</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">key fades it away.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Last of all the screen changes to</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the sharper 640 by 480 mode and</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">shows what looks like the DOS</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">prompt of the folder the game</text>
+<text x="362" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">was written in.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">The upper part is the 320 by 200 screen, the prompt the 640 by 480 one; both drawn here at one size. Seen in the run.</text>
+</svg>

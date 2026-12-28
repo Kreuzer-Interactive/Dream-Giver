@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s06-5_the-title-wobbles-in-t">
+<title id="s06-5_the-title-wobbles-in-t">The title wobbles in (Step 6 · 5 Oct 1994 · INTRO.BAS)</title>
+<defs>
+<marker id="s06-5_the-title-wobbles-in-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s06-5_the-title-wobbles-in-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s06-5_the-title-wobbles-in-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s06-5_the-title-wobbles-in-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">The title wobbles in</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 6 · 5 Oct 1994 · INTRO.BAS</text>
+<rect x="16" y="50" width="328" height="208" rx="4" fill="#2b2c36"/>
+<rect x="20" y="54" width="320" height="200" fill="#0b0c14"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s06-5_the-title-wobbles-in-c)">
+<rect x="1" y="10" width="320" height="191" fill="#000000" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="6.3" y="13.65" width="309.4" height="183.7" fill="#141420" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="11.6" y="17.3" width="298.8" height="176.4" fill="#242430" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="16.9" y="20.95" width="288.2" height="169.1" fill="#343440" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="22.2" y="24.6" width="277.6" height="161.8" fill="#444450" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="27.5" y="28.25" width="267" height="154.5" fill="#555561" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="32.8" y="31.9" width="256.4" height="147.2" fill="#656571" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="38.1" y="35.55" width="245.8" height="139.9" fill="#757581" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="43.4" y="39.2" width="235.2" height="132.6" fill="#858591" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="48.7" y="42.85" width="224.6" height="125.3" fill="#9595a1" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="54" y="46.5" width="214" height="118" fill="#aeaeba" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="59.3" y="50.15" width="203.4" height="110.7" fill="#c6c6d2" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="64.6" y="53.8" width="192.8" height="103.4" fill="#e6e6f2" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="69.9" y="57.45" width="182.2" height="96.1" fill="#fafafa" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="73" y="56" width="179" height="99" fill="#2a3c8a" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="73" y="126" width="179" height="29" fill="#1c6a24" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="113" y="74" width="101" height="21" fill="#c68550" fill-opacity="1" shape-rendering="crispEdges"/>
+<text x="119" y="87.8" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.5" font-weight="700" fill="#7a1010" textLength="88" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Dream Giver</text>
+<path d="M131.5 74.5 L231.5 74.5 L251.5 94.5 L151.5 94.5 Z" fill="none" fill-opacity="1" stroke="#ffcf5c" stroke-width="1" stroke-linejoin="miter" stroke-dasharray="3 2"/>
+<path d="M143.5 126.5 L251.5 126.5" fill="none" fill-opacity="1" stroke="#ffcf5c" stroke-width="1" stroke-linejoin="miter" stroke-dasharray="3 2"/>
+<line x1="73.5" y1="56.5" x2="171.5" y2="154.5" stroke="#ffcf5c" stroke-width="0.8" stroke-linecap="square" stroke-dasharray="3 2"/>
+<line x1="153.5" y1="56.5" x2="251.5" y2="154.5" stroke="#ffcf5c" stroke-width="0.8" stroke-linecap="square" stroke-dasharray="3 2"/>
+<line x1="150" y1="50" x2="186" y2="50" stroke="#ffcf5c" stroke-width="1.2" marker-end="url(#s06-5_the-title-wobbles-in-aA)"/>
+<text x="162" y="172" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">dashed: where things sit when each row</text>
+<text x="162" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#ffcf5c" text-anchor="middle">starts one dot further along</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">After the fourth scene the title</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">picture, TRY.PIC, is shown leaning:</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">every row of dots starts a few dots</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">further along than the row above.</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The lean goes from 4 dots a row to</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">none, to 4 the other way and back,</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">then 3, 2, 1, and the picture</text>
+<text x="362" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">stands straight.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the source: the file is read one byte late into a block that was told a wrong width. Seen in the run.</text>
+</svg>

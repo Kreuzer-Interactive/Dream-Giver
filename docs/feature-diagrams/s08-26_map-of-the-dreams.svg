@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 326" width="660" height="326" role="img" aria-labelledby="s08-26_map-of-the-dreams-t">
+<title id="s08-26_map-of-the-dreams-t">The dreams: 18 rooms (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-26_map-of-the-dreams-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-26_map-of-the-dreams-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-26_map-of-the-dreams-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-26_map-of-the-dreams-c"><rect x="0" y="0" width="620" height="220"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="325" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">The dreams: 18 rooms</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="621" height="221" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-26_map-of-the-dreams-c)">
+<line x1="100" y1="190.4" x2="100" y2="144.8" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="100" y1="144.8" x2="100" y2="99.2" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="100" y1="144.8" x2="40" y2="122" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="40" y1="122" x2="40" y2="84" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="40" y1="84" x2="40" y2="46" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="364" y1="190.4" x2="304" y2="167.6" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="304" y1="167.6" x2="346" y2="122" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="304" y1="167.6" x2="244" y2="129.6" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="244" y1="129.6" x2="184" y2="129.6" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="244" y1="129.6" x2="286" y2="84" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="244" y1="129.6" x2="346" y2="122" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="286" y1="84" x2="346" y2="46" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="520" y1="182.8" x2="460" y2="137.2" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="520" y1="182.8" x2="580" y2="137.2" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="460" y1="137.2" x2="520" y2="91.6" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="580" y1="137.2" x2="520" y2="91.6" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="520" y1="91.6" x2="520" y2="46" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<rect x="12.5" y="34.5" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="40" y="44" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">HOUSEF6</text>
+<text x="40" y="54" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">gazebo</text>
+<rect x="12.5" y="72.5" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="40" y="82" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">HOUSEF5</text>
+<text x="40" y="92" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">back porch</text>
+<rect x="12.5" y="110.5" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="40" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">HOUSEF4</text>
+<text x="40" y="130" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">ballroom</text>
+<rect x="72.5" y="87.7" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="100" y="97.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">HOUSEF3</text>
+<text x="100" y="107.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">bedroom</text>
+<rect x="72.5" y="133.3" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="100" y="142.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">HOUSEF2</text>
+<text x="100" y="152.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">entrance</text>
+<rect x="72.5" y="178.9" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="100" y="188.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">HOUSEF</text>
+<text x="100" y="198.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">the house</text>
+<rect x="318.5" y="34.5" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="346" y="44" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREAM26</text>
+<text x="346" y="54" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">village, statue</text>
+<rect x="258.5" y="72.5" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="286" y="82" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREAM24</text>
+<text x="286" y="92" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">hill</text>
+<rect x="318.5" y="110.5" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="346" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREAM25</text>
+<text x="346" y="130" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">cliff</text>
+<rect x="156.5" y="118.1" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="184" y="127.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREAM23</text>
+<text x="184" y="137.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">waterfall</text>
+<rect x="216.5" y="118.1" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="244" y="127.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREAM27</text>
+<text x="244" y="137.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">middle</text>
+<rect x="276.5" y="156.1" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="304" y="165.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREAM22</text>
+<text x="304" y="175.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">light forest</text>
+<rect x="336.5" y="178.9" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="364" y="188.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREAM21</text>
+<text x="364" y="198.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">coast</text>
+<rect x="492.5" y="34.5" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="520" y="44" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREMDRK3</text>
+<text x="520" y="54" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">altar</text>
+<rect x="492.5" y="80.1" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="520" y="89.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREMDRK4</text>
+<text x="520" y="99.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">cavern</text>
+<rect x="432.5" y="125.7" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="460" y="135.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREMDRK2</text>
+<text x="460" y="145.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">lava path</text>
+<rect x="552.5" y="125.7" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="580" y="135.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREMDRK5</text>
+<text x="580" y="145.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">chasm</text>
+<rect x="492.5" y="171.3" width="56" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="520" y="180.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#2a2723" text-anchor="middle">DREMDRK</text>
+<text x="520" y="190.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">the pit</text>
+<text x="12" y="14" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">Dream 1: the house</text>
+<text x="156" y="14" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">Dream 2: the island</text>
+<text x="432" y="14" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">Dream 3: the cavern</text>
+<rect x="110" y="166.9" width="22" height="11" rx="5.5" fill="#8a5a00"/>
+<text x="121" y="175.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">in</text>
+<rect x="50" y="22.5" width="22" height="11" rx="5.5" fill="#8a5a00"/>
+<text x="61" y="30.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">out</text>
+<rect x="374" y="166.9" width="22" height="11" rx="5.5" fill="#8a5a00"/>
+<text x="385" y="175.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">in</text>
+<rect x="356" y="22.5" width="22" height="11" rx="5.5" fill="#8a5a00"/>
+<text x="367" y="30.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">out</text>
+<rect x="530" y="159.3" width="22" height="11" rx="5.5" fill="#8a5a00"/>
+<text x="541" y="167.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">in</text>
+<rect x="530" y="22.5" width="22" height="11" rx="5.5" fill="#8a5a00"/>
+<text x="541" y="30.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">out</text>
+</g>
+<text x="20" y="298" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the 18 room files. Dashed: a way that has to be opened. The house and the pit start with no way out.</text>
+<text x="20" y="313" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Deaths: on the island, south from DREAM21, 22 or 27; in the cavern, north from DREMDRK4 or 5 until the way is safe.</text>
+</svg>

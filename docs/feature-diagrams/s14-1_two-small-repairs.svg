@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s14-1_two-small-repairs-t">
+<title id="s14-1_two-small-repairs-t">Two small repairs (Step 14 · 4 Oct 2004 · INTRO.BAS, LOGO.BAS)</title>
+<defs>
+<marker id="s14-1_two-small-repairs-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s14-1_two-small-repairs-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s14-1_two-small-repairs-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s14-1_two-small-repairs-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Two small repairs</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 14 · 4 Oct 2004 · INTRO.BAS, LOGO.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s14-1_two-small-repairs-c)">
+<text x="8" y="16" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">INTRO.BAS: one line added inside SUB intro</text>
+<rect x="8.5" y="22.5" width="304" height="30" rx="3" fill="#f4f2ec" stroke="#cfcac1"/>
+<text x="13" y="34" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="400" fill="#5b564e" xml:space="preserve">DIM h(1500): DIM i(250)</text>
+<text x="13" y="45" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="700" fill="#2a2723" xml:space="preserve">DIM qa(6), qb(6), fx(6), fy(6)</text>
+<text x="8" y="66" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">The four lists are declared. QuickBASIC now loads and runs it.</text>
+<text x="8" y="92" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">LOGO.BAS: three lines</text>
+<rect x="8.5" y="98.5" width="304" height="41" rx="3" fill="#f4f2ec" stroke="#cfcac1"/>
+<text x="13" y="110" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.6" font-weight="700" fill="#2a2723" xml:space="preserve">FOR i = 1 TO 128 STEP 2</text>
+<text x="13" y="121" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.6" font-weight="400" fill="#5b564e" xml:space="preserve">PUT (i, 30), a, XOR: FOR d = 1 TO 1: SOUND 32676, .5: NEXT d</text>
+<text x="13" y="132" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.6" font-weight="400" fill="#5b564e" xml:space="preserve">a$ = INKEY$: IF a$ = &quot;s&quot; THEN x = 1: GOTO 101</text>
+<text x="8" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">The words slide two dots a step, twice as fast as in 1995.</text>
+<text x="8" y="163" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">The key s is looked for after the word is put down, not before.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Nine years on, the two files are</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">opened again and saved 26</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">minutes apart.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The first repair is what lets the</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">game be run from the editor.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the source; these two saves were not run by themselves. They are part of the program compiled on 9 Oct 2006.</text>
+</svg>

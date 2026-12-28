@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s10-7_three-new-stops-on-the-way-t">
+<title id="s10-7_three-new-stops-on-the-way-t">Three new stops on the way (Step 10 · 21 Nov 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s10-7_three-new-stops-on-the-way-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s10-7_three-new-stops-on-the-way-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s10-7_three-new-stops-on-the-way-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s10-7_three-new-stops-on-the-way-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Three new stops on the way</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 10 · 21 Nov 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s10-7_three-new-stops-on-the-way-c)">
+<circle cx="22" cy="26" r="10" fill="#fbeeee" stroke="#a01818"/>
+<text x="22" y="30" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#a01818" text-anchor="middle" font-weight="700">1</text>
+<text x="40" y="22" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#2a2723" text-anchor="start" font-weight="700">North out of the valley (CTY11)</text>
+<text x="40" y="36" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">A spider-droid guards the path. Until it is smashed</text>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">with the pipe, walking north is death.</text>
+<circle cx="22" cy="82" r="10" fill="#fbeeee" stroke="#a01818"/>
+<text x="22" y="86" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#a01818" text-anchor="middle" font-weight="700">2</text>
+<text x="40" y="78" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#2a2723" text-anchor="start" font-weight="700">Into the base door (BASE1)</text>
+<text x="40" y="92" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">Unless the droid was mended to guard your back, the</text>
+<text x="40" y="104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">head appears, speaks, and you are shot from behind.</text>
+<circle cx="22" cy="138" r="10" fill="#fbeeee" stroke="#a01818"/>
+<text x="22" y="142" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#a01818" text-anchor="middle" font-weight="700">3</text>
+<text x="40" y="134" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#2a2723" text-anchor="start" font-weight="700">North in the cavern (DREMDRK4)</text>
+<text x="40" y="148" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">While the fire burns, the figure will not walk: the</text>
+<text x="40" y="160" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">room&#x27;s message about the fire is printed instead.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The last part of the city, the</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">valley and the base, is wired up</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">in this save.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">These are walks the program</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">looks out for by the name of the</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">room, like the three dreams.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the source. The words printed are kept in the room file, in specials that have no key: numbers 16 and 17.</text>
+</svg>

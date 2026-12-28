@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s05-1_logo-starts-the-intro-t">
+<title id="s05-1_logo-starts-the-intro-t">The logo starts the intro (Step 5 · 16 Aug 1994 · LOGO.BAS)</title>
+<defs>
+<marker id="s05-1_logo-starts-the-intro-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s05-1_logo-starts-the-intro-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s05-1_logo-starts-the-intro-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s05-1_logo-starts-the-intro-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">The logo starts the intro</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 5 · 16 Aug 1994 · LOGO.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s05-1_logo-starts-the-intro-c)">
+<rect x="14.5" y="30.5" width="84" height="44" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="56" y="42" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#2a2723" text-anchor="middle">LOGO.BAS</text>
+<text x="56" y="53" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#5b564e" text-anchor="middle">spheres and</text>
+<text x="56" y="63" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#5b564e" text-anchor="middle">words</text>
+<rect x="118.5" y="30.5" width="84" height="44" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="160" y="42" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#2a2723" text-anchor="middle">INTRO.BAS</text>
+<text x="160" y="53" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#5b564e" text-anchor="middle">four pictures,</text>
+<text x="160" y="63" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#5b564e" text-anchor="middle">the title</text>
+<rect x="222.5" y="30.5" width="84" height="44" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="264" y="42" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#2a2723" text-anchor="middle">DOS</text>
+<text x="264" y="53" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#5b564e" text-anchor="middle">the next line of</text>
+<text x="264" y="63" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#5b564e" text-anchor="middle">a batch file</text>
+<line x1="98" y1="52" x2="116" y2="52" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s05-1_logo-starts-the-intro-aB)"/>
+<line x1="202" y1="52" x2="220" y2="52" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s05-1_logo-starts-the-intro-aB)"/>
+<text x="107" y="24" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#8a5a00" text-anchor="middle">RUN &quot;intro&quot;</text>
+<text x="211" y="24" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#8a5a00" text-anchor="middle">SYSTEM</text>
+<path d="M56.5 74.5 L56.5 100.5 L264.5 100.5 L264.5 76.5" fill="none" fill-opacity="1" stroke="#8a5a00" stroke-width="1" stroke-linejoin="miter" stroke-dasharray="4 3"/>
+<line x1="264" y1="80" x2="264" y2="75" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s05-1_logo-starts-the-intro-aB)"/>
+<text x="160" y="114" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#8a5a00" text-anchor="middle">Esc in the logo: straight to DOS, past the intro</text>
+<text x="14" y="146" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">Changed in the logo itself:</text>
+<text x="14" y="160" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.8" fill="#5b564e" text-anchor="start">Industries/ becomes Industries. A short rest is played before</text>
+<text x="14" y="173" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.8" fill="#5b564e" text-anchor="start">the intro is loaded.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Until now the logo ended by</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">itself. Now its last line loads and</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">runs the intro.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The game is not started from</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">here. Something else had to do</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">that: likely a batch file, not on</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the discs.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Seen in the run: LOGO.BAS of 16 Aug 1994 went on into INTRO.BAS of 5 Oct 1994 without a key being pressed.</text>
+</svg>

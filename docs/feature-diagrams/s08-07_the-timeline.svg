@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s08-07_the-timeline-t">
+<title id="s08-07_the-timeline-t">The timeline (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-07_the-timeline-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-07_the-timeline-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-07_the-timeline-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-07_the-timeline-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">The timeline</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-07_the-timeline-c)">
+<line x1="60.5" y1="150.5" x2="290.5" y2="150.5" stroke="#9a958b" stroke-width="1.5" stroke-linecap="square" shape-rendering="crispEdges"/>
+<line x1="60.5" y1="146.5" x2="60.5" y2="154.5" stroke="#9a958b" stroke-width="1.2" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="60" y="166" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#5b564e" text-anchor="middle">0</text>
+<line x1="121.026" y1="146.5" x2="121.026" y2="154.5" stroke="#9a958b" stroke-width="1.2" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="120.526" y="166" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#5b564e" text-anchor="middle">0.5</text>
+<line x1="181.553" y1="146.5" x2="181.553" y2="154.5" stroke="#9a958b" stroke-width="1.2" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="181.053" y="166" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#5b564e" text-anchor="middle">1</text>
+<line x1="242.079" y1="146.5" x2="242.079" y2="154.5" stroke="#9a958b" stroke-width="1.2" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="241.579" y="166" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#5b564e" text-anchor="middle">1.5</text>
+<line x1="290.5" y1="146.5" x2="290.5" y2="154.5" stroke="#9a958b" stroke-width="1.2" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="290" y="166" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#5b564e" text-anchor="middle">1.9</text>
+<text x="294" y="153" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#5b564e" text-anchor="start">s</text>
+<text x="10" y="34" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start" font-weight="700">cell 1</text>
+<line x1="60.5" y1="30.5" x2="290.5" y2="30.5" stroke="#e6e2d9" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<rect x="91.8158" y="24" width="9" height="12" fill="#2a3c8a" stroke="#55596e"/>
+<text x="96.3158" y="21" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.5" fill="#5b564e" text-anchor="middle">0.3</text>
+<rect x="224.974" y="24" width="9" height="12" fill="#2a3c8a" stroke="#55596e"/>
+<text x="229.474" y="21" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.5" fill="#5b564e" text-anchor="middle">1.4</text>
+<text x="10" y="56" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start" font-weight="700">cell 2</text>
+<line x1="60.5" y1="52.5" x2="290.5" y2="52.5" stroke="#e6e2d9" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<rect x="128.132" y="46" width="9" height="12" fill="#2a3c8a" stroke="#55596e"/>
+<text x="132.632" y="43" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.5" fill="#5b564e" text-anchor="middle">0.6</text>
+<rect x="200.763" y="46" width="9" height="12" fill="#2a3c8a" stroke="#55596e"/>
+<text x="205.263" y="43" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.5" fill="#5b564e" text-anchor="middle">1.2</text>
+<text x="10" y="78" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start" font-weight="700">cell 3</text>
+<line x1="60.5" y1="74.5" x2="290.5" y2="74.5" stroke="#e6e2d9" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<rect x="164.447" y="68" width="9" height="12" fill="#2a3c8a" stroke="#55596e"/>
+<text x="168.947" y="65" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.5" fill="#5b564e" text-anchor="middle">0.9</text>
+<text x="10" y="100" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start" font-weight="700">cell 4</text>
+<line x1="60.5" y1="96.5" x2="290.5" y2="96.5" stroke="#e6e2d9" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<rect x="116.026" y="90" width="9" height="12" fill="#2a3c8a" stroke="#55596e"/>
+<text x="120.526" y="87" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.5" fill="#5b564e" text-anchor="middle">0.5</text>
+<text x="10" y="122" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#2a2723" text-anchor="start" font-weight="700">cell 5</text>
+<line x1="60.5" y1="118.5" x2="290.5" y2="118.5" stroke="#e6e2d9" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<rect x="176.553" y="112" width="9" height="12" fill="#2a3c8a" stroke="#55596e"/>
+<text x="181.053" y="109" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.5" fill="#5b564e" text-anchor="middle">1</text>
+<line x1="290.5" y1="20.5" x2="290.5" y2="150.5" stroke="#8a5a00" stroke-width="1" stroke-linecap="square" stroke-dasharray="3 2" shape-rendering="crispEdges"/>
+<text x="286" y="138" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#8a5a00" text-anchor="end">clean picture, start again</text>
+<text x="10" y="186" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">each mark: that cell is put on the picture at its own place</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Ten times a second the game looks</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">at its clock. When the time equals</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">one of a cell&#x27;s two times, that cell</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">is stamped on the picture, and</text>
+<text x="362" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">stays. When the time passes the</text>
+<text x="362" y="143" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">first number of the file, the clean</text>
+<text x="362" y="158" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">picture is put back and the count</text>
+<text x="362" y="173" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">starts again.</text>
+<text x="362" y="195" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">A time of -1 never comes.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">The values of SUB2, the corridor: 1.8 in the file. Seen in the run: each cell at its times, a round every 1.93 seconds.</text>
+</svg>

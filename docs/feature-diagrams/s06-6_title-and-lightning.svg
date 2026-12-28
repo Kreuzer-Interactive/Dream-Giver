@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s06-6_title-and-lightning-t">
+<title id="s06-6_title-and-lightning-t">Title, lightning, and out (Step 6 · 5 Oct 1994 · INTRO.BAS)</title>
+<defs>
+<marker id="s06-6_title-and-lightning-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s06-6_title-and-lightning-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s06-6_title-and-lightning-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s06-6_title-and-lightning-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Title, lightning, and out</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 6 · 5 Oct 1994 · INTRO.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s06-6_title-and-lightning-c)">
+<rect x="8.5" y="20.5" width="68" height="42" fill="#0b0c14" stroke="#55596e"/>
+<text x="42" y="38" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" fill="#e8e6df" text-anchor="middle">TRY.PIC</text>
+<text x="42" y="52" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#b9bccb" text-anchor="middle">wobbles in, stands</text>
+<text x="42" y="76" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="middle">about 6 s</text>
+<line x1="77" y1="41" x2="85" y2="41" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s06-6_title-and-lightning-aB)"/>
+<rect x="86.5" y="20.5" width="68" height="42" fill="#0b0c14" stroke="#55596e"/>
+<text x="120" y="38" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" fill="#e8e6df" text-anchor="middle">TITLE3.PIC</text>
+<text x="120" y="52" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#b9bccb" text-anchor="middle">night, lightning</text>
+<text x="120" y="76" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="middle">2.3 s</text>
+<line x1="155" y1="41" x2="163" y2="41" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s06-6_title-and-lightning-aB)"/>
+<rect x="164.5" y="20.5" width="68" height="42" fill="#0b0c14" stroke="#55596e"/>
+<text x="198" y="38" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" fill="#e8e6df" text-anchor="middle">TITLE2.PIC</text>
+<text x="198" y="52" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#b9bccb" text-anchor="middle">a second flash</text>
+<text x="198" y="76" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="middle">1.8 s</text>
+<line x1="233" y1="41" x2="241" y2="41" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s06-6_title-and-lightning-aB)"/>
+<rect x="242.5" y="20.5" width="68" height="42" fill="#0b0c14" stroke="#55596e"/>
+<text x="276" y="38" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.2" fill="#e8e6df" text-anchor="middle">TITLE3.PIC</text>
+<text x="276" y="52" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8" fill="#b9bccb" text-anchor="middle">again</text>
+<text x="276" y="76" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="middle">3 s</text>
+<text x="8" y="104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.8" fill="#5b564e" text-anchor="start">Then the program ends and gives the computer back to DOS.</text>
+<path d="M8.5 118.5 h140 l10 10 v60 h-150 z" fill="#ffffff" stroke="#9a958b" stroke-width="1"/>
+<path d="M148.5 118.5 v10 h10" fill="none" stroke="#9a958b" stroke-width="1"/>
+<text x="14" y="131" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="10" font-weight="700" fill="#2a2723">INTROD.DAT</text>
+<text x="14" y="145" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">5.2</text>
+<text x="14" y="156.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">.2,.2,77,20</text>
+<text x="14" y="168" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">.6,.6,77,20</text>
+<text x="14" y="179.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">... 6 lines a picture</text>
+<text x="166" y="140" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">seven timelines, read in</text>
+<text x="166" y="153" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">the order the pictures</text>
+<text x="166" y="166" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">are shown</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The storm pictures have lightning</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">in their animation cells, so the</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">sky flashes while they are up.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">A tune plays over the title.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">The wobble time is about; the others are from the source. The first lines of INTROD.DAT are real.</text>
+</svg>

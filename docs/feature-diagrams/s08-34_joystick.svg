@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s08-34_joystick-t">
+<title id="s08-34_joystick-t">Joystick (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-34_joystick-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-34_joystick-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-34_joystick-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-34_joystick-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Joystick</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-34_joystick-c)">
+<rect x="30" y="24" width="132" height="132" fill="#f4f2ec" stroke="#9a958b"/>
+<rect x="63" y="57" width="66" height="66" fill="#ffffff" stroke="#8a5a00" stroke-dasharray="3 2"/>
+<text x="46.5" y="45" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#2a2723" text-anchor="middle">7</text>
+<text x="96" y="45" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#2a2723" text-anchor="middle">8</text>
+<text x="145.5" y="45" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#2a2723" text-anchor="middle">9</text>
+<text x="46.5" y="94.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#2a2723" text-anchor="middle">4</text>
+<text x="145.5" y="94.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#2a2723" text-anchor="middle">6</text>
+<text x="46.5" y="144" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#2a2723" text-anchor="middle">1</text>
+<text x="96" y="144" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#2a2723" text-anchor="middle">2</text>
+<text x="145.5" y="144" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#2a2723" text-anchor="middle">3</text>
+<text x="96" y="93" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#8a5a00" text-anchor="middle">rest</text>
+<text x="30" y="18" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#5b564e" text-anchor="start">stick reading 0 ... 40 ... 120 ...</text>
+<text x="30" y="176" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">outside the middle square the stick counts as that</text>
+<text x="30" y="189" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">number-pad key</text>
+<path d="M196.5 24.5 h102 l10 10 v40 h-112 z" fill="#ffffff" stroke="#9a958b" stroke-width="1"/>
+<path d="M298.5 24.5 v10 h10" fill="none" stroke="#9a958b" stroke-width="1"/>
+<text x="202" y="37" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="10" font-weight="700" fill="#2a2723">JOY.DAT</text>
+<text x="202" y="51" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">&quot;n&quot;,1,4,145,148,74,76</text>
+<text x="196" y="92" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#5b564e" text-anchor="start">the first word: n is off.</text>
+<text x="196" y="104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#5b564e" text-anchor="start">The six numbers are</text>
+<text x="196" y="116" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#5b564e" text-anchor="start">read and written back,</text>
+<text x="196" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#5b564e" text-anchor="start">not used in this save.</text>
+</g>
+<rect x="362.5" y="55.5" width="28" height="24" rx="5" fill="#ffffff" stroke="#b9b5ad"/><rect x="363.5" y="76.5" width="26" height="2.5" fill="#d8d4cb"/>
+<text x="376.5" y="71" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="12.5" font-weight="700" fill="#1d1b18" text-anchor="middle">j</text>
+<text x="416" y="67" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Joystick off, and on. The</text>
+<text x="416" y="82" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">choice is kept in JOY.DAT.</text>
+<text x="362" y="114" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Button A is Enter. Button B is</text>
+<text x="362" y="129" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the quick cursor.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the source; not run, no joystick here. The line shown is the JOY.DAT found with the game (21 Apr 1996).</text>
+</svg>

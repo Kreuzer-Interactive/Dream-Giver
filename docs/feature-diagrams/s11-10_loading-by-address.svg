@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s11-10_loading-by-address-t">
+<title id="s11-10_loading-by-address-t">Loading by address (Step 11 · 30 Apr 1995 · five programs)</title>
+<defs>
+<marker id="s11-10_loading-by-address-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s11-10_loading-by-address-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s11-10_loading-by-address-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s11-10_loading-by-address-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Loading by address</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 11 · 30 Apr 1995 · five programs</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s11-10_loading-by-address-c)">
+<text x="10" y="16" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">1994</text>
+<rect x="10.5" y="22.5" width="300" height="41" rx="3" fill="#f4f2ec" stroke="#cfcac1"/>
+<text x="15" y="34" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="400" fill="#5b564e" xml:space="preserve">DIM b(10400)</text>
+<text x="15" y="45" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="400" fill="#5b564e" xml:space="preserve">DEF SEG = VARSEG(b(1))</text>
+<text x="15" y="56" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="700" fill="#2a2723" xml:space="preserve">BLOAD q$ + &quot;.pic&quot;, 0</text>
+<text x="10" y="82" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">30 Apr 1995</text>
+<rect x="10.5" y="88.5" width="300" height="41" rx="3" fill="#f4f2ec" stroke="#cfcac1"/>
+<text x="15" y="100" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="400" fill="#5b564e" xml:space="preserve">zog = 10800: DIM b(1 TO zog)</text>
+<text x="15" y="111" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="400" fill="#5b564e" xml:space="preserve">DEF SEG = VARSEG(b(1))</text>
+<text x="15" y="122" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="700" fill="#2a2723" xml:space="preserve">BLOAD q$ + &quot;.pic&quot;, VARPTR(b(1))</text>
+<text x="10" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">Every picture is loaded straight into a list of numbers. The old</text>
+<text x="10" y="163" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">lines took it for granted that the list starts at the very</text>
+<text x="10" y="176" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">beginning of its piece of memory. The new ones ask where it is.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Nothing a player sees. In the</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">editor the old way worked. In a</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">compiled program lists can sit</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">anywhere, and a picture loaded to</text>
+<text x="362" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the wrong place wrecks the</text>
+<text x="362" y="143" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">program.</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Every BLOAD and BSAVE of the</text>
+<text x="362" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">game and the intro is changed.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the source: 9 places in ARUNNER.BAS and 9 in INTRO.BAS. The 4 in ENDING.BAS were left as they were.</text>
+</svg>

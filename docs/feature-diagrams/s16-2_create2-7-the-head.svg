@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 331" width="660" height="331" role="img" aria-labelledby="s16-2_create2-7-the-head-t">
+<title id="s16-2_create2-7-the-head-t">CREATE2.7: the head (CREATE2.7 · 30 Aug 1994)</title>
+<defs>
+<marker id="s16-2_create2-7-the-head-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s16-2_create2-7-the-head-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s16-2_create2-7-the-head-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s16-2_create2-7-the-head-c"><rect x="0" y="0" width="640" height="480"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="330" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">CREATE2.7: the head</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">CREATE2.7 · 30 Aug 1994</text>
+<rect x="16" y="50" width="328" height="248" rx="4" fill="#2b2c36"/>
+<rect x="20" y="54" width="320" height="240" fill="#0b0c14"/>
+<g transform="translate(20 54) scale(0.5)" clip-path="url(#s16-2_create2-7-the-head-c)">
+<rect x="200.5" y="200.5" width="91" height="101" fill="none" fill-opacity="1" stroke="#aa00aa" stroke-width="2" shape-rendering="crispEdges"/>
+<rect x="201" y="201" width="90" height="100" fill="#55617d" fill-opacity="1" shape-rendering="crispEdges"/>
+<ellipse cx="245.5" cy="245.5" rx="28" ry="34" fill="#e2a171" stroke="#e2a171" stroke-width="2"/>
+<line x1="291.5" y1="250.5" x2="330" y2="250" stroke="#ffcf5c" stroke-width="0.7"/>
+<circle cx="291.5" cy="250.5" r="1.4" fill="#ffcf5c"/>
+<text x="336" y="240" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="19" fill="#ffcf5c" text-anchor="start">a frame of 90 by 100 dots</text>
+<text x="336" y="264" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="19" fill="#ffcf5c" text-anchor="start">in the middle of the screen</text>
+<text x="20" y="60" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="19" fill="#ffcf5c" text-anchor="start">the 640 by 480 screen, 16 colours from 16COLO.PAL</text>
+<text x="20" y="380" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="19" fill="#ffcf5c" text-anchor="start">the same place and size the game shows the head at,</text>
+<text x="20" y="404" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="19" fill="#ffcf5c" text-anchor="start">before it slides it up</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Another copy of the room editor,</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">for the one screen of the game</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">that is not in 256 colours.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">It saves the framed block, 5,200</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">bytes. HEAD.PIC and HEAD2.PIC are</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">5,207 bytes and were saved the</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">same day, 17:09 and 18:58; this</text>
+<text x="362" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">file at 17:18.</text>
+<text x="20" y="318" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Shown at half size. From the source; not run. Found beside the August editor, not among the saves of the game.</text>
+</svg>

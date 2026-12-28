@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s13-1_four-lines-of-comment-t">
+<title id="s13-1_four-lines-of-comment-t">Four lines of comment (Step 13 · 27 Jul 1996 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s13-1_four-lines-of-comment-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s13-1_four-lines-of-comment-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s13-1_four-lines-of-comment-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s13-1_four-lines-of-comment-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Four lines of comment</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 13 · 27 Jul 1996 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s13-1_four-lines-of-comment-c)">
+<rect x="8.5" y="10.5" width="304" height="74" rx="3" fill="#f4f2ec" stroke="#cfcac1"/>
+<text x="13" y="22" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8" font-weight="700" fill="#2a2723" xml:space="preserve">&#x27;--Programmed in Quick Basic 4.5 by Jon Kreuzer----</text>
+<text x="13" y="33" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8" font-weight="700" fill="#2a2723" xml:space="preserve">&#x27;Type: qb /l qb.qlb</text>
+<text x="13" y="44" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8" font-weight="700" fill="#2a2723" xml:space="preserve">&#x27;to load Quick Basic with the library for Call Int86old</text>
+<text x="13" y="55" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8" font-weight="700" fill="#2a2723" xml:space="preserve">&#x27;Load logo.bas, intro.bas, ending.bas, hint.bas</text>
+<text x="13" y="66" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8" font-weight="400" fill="#5b564e" xml:space="preserve">DECLARE SUB logo ()</text>
+<text x="13" y="77" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8" font-weight="400" fill="#5b564e" xml:space="preserve">DECLARE SUB intro ()</text>
+<text x="8" y="110" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#5b564e" text-anchor="start">Added at the top. Not one line of the program is changed.</text>
+<text x="8" y="136" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#5b564e" text-anchor="start">The third line names a library routine, Int86old, that this file</text>
+<text x="8" y="149" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#5b564e" text-anchor="start">never calls. The lost save behind the EXE of 21 Dec 1995 did.</text>
+<text x="8" y="162" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#5b564e" text-anchor="start">So the note describes that save, and was put on the older one.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">A source pack of 27 Jul 1996 has</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the April program with a note on</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">how to load it.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">That the note fits another save is</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">an inference from its third line.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">The lines are as in the file. The other four sources in the pack are those of 30 Apr 1995, unchanged.</text>
+</svg>

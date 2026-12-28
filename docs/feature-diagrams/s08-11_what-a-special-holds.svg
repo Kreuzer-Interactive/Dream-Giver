@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s08-11_what-a-special-holds-t">
+<title id="s08-11_what-a-special-holds-t">What a special holds (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-11_what-a-special-holds-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-11_what-a-special-holds-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-11_what-a-special-holds-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-11_what-a-special-holds-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">What a special holds</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-11_what-a-special-holds-c)">
+<text x="10" y="14" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">SUB1, special 1</text>
+<text x="166" y="14" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">SUB2, special 20</text>
+<text x="10" y="30" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">way out to add</text>
+<text x="78" y="30" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">(none)</text>
+<text x="196" y="30" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">8cty1</text>
+<line x1="10.5" y1="20.5" x2="310.5" y2="20.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="45" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">message</text>
+<text x="78" y="45" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">You grab the identifica-</text>
+<text x="196" y="45" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">You now run the security</text>
+<line x1="10.5" y1="35.5" x2="310.5" y2="35.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="60" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start"></text>
+<text x="78" y="60" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">tion card from the ...</text>
+<text x="196" y="60" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">card through. ...</text>
+<text x="10" y="75" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">key</text>
+<text x="78" y="75" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">g</text>
+<text x="196" y="75" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">u</text>
+<line x1="10.5" y1="65.5" x2="310.5" y2="65.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="90" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">must be set</text>
+<text x="78" y="90" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">0</text>
+<text x="196" y="90" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">61</text>
+<line x1="10.5" y1="80.5" x2="310.5" y2="80.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="105" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">can&#x27;t be set</text>
+<text x="78" y="105" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">70</text>
+<text x="196" y="105" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">0</text>
+<line x1="10.5" y1="95.5" x2="310.5" y2="95.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">gets set</text>
+<text x="78" y="120" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">70</text>
+<text x="196" y="120" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">82</text>
+<line x1="10.5" y1="110.5" x2="310.5" y2="110.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">extra word</text>
+<text x="78" y="135" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">i22invenb</text>
+<text x="196" y="135" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" font-weight="700" fill="#2a2723">(none)</text>
+<line x1="10.5" y1="125.5" x2="310.5" y2="125.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="162" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">Left: Get, while switch 70 is off. Sets 70 and gives a thing,</text>
+<text x="10" y="174" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">picture row 2, place 2 of sheet INVENB.</text>
+<text x="10" y="190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" fill="#5b564e" text-anchor="start">Right: Use thing 61. Sets 82 and opens the way north to CTY1.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Seven fields, the ones the room</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">editor asks for.</text>
+<text x="362" y="105" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The key is one or two letters:</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">l g o p u, the five icons.</text>
+<text x="362" y="142" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">For Use, the must-be-set number</text>
+<text x="362" y="157" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">is also the number of the thing</text>
+<text x="362" y="172" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">that has to be chosen.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Both specials are from the real room files. The first was seen working in the runs of every save of the game.</text>
+</svg>

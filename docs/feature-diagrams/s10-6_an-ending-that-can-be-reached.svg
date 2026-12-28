@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s10-6_an-ending-that-can-be-reached-t">
+<title id="s10-6_an-ending-that-can-be-reached-t">An ending that can be reached (Step 10 · 21 Nov 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s10-6_an-ending-that-can-be-reached-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s10-6_an-ending-that-can-be-reached-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s10-6_an-ending-that-can-be-reached-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s10-6_an-ending-that-can-be-reached-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">An ending that can be reached</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 10 · 21 Nov 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s10-6_an-ending-that-can-be-reached-c)">
+<rect x="8.5" y="10.5" width="120" height="30" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="68" y="22" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#2a2723" text-anchor="middle">the last special</text>
+<text x="68" y="33" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">Use the blaster on the brain</text>
+<rect x="150.5" y="10.5" width="70" height="30" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="185" y="22" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#2a2723" text-anchor="middle">a key</text>
+<text x="185" y="33" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">then the head</text>
+<rect x="242.5" y="10.5" width="68" height="30" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="276" y="22" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#2a2723" text-anchor="middle">antidote?</text>
+<text x="276" y="33" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">switch 144</text>
+<line x1="128" y1="25" x2="148" y2="25" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s10-6_an-ending-that-can-be-reached-aB)"/>
+<line x1="220" y1="25" x2="240" y2="25" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s10-6_an-ending-that-can-be-reached-aB)"/>
+<rect x="150.5" y="76.5" width="160" height="30" rx="3" fill="#f3f8ee" stroke="#9a958b"/>
+<text x="230" y="88" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#2a2723" text-anchor="middle">yes: RUN &quot;cty18.dat&quot;</text>
+<text x="230" y="99" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">the ending</text>
+<rect x="8.5" y="122.5" width="302" height="44" rx="3" fill="#fbeeee" stroke="#9a958b"/>
+<text x="159" y="134" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#2a2723" text-anchor="middle">no:</text>
+<text x="159" y="145" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">YOU HAVE WON! YET SINCE YOU DID NOT FIND THE ANTIDOTE TO</text>
+<text x="159" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">THE PLAGUE, THE REMAINING SYMPTOMS WILL KILL YOU</text>
+<text x="159" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">WITHIN A DAY.</text>
+<line x1="276" y1="40" x2="250" y2="74" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s10-6_an-ending-that-can-be-reached-aB)"/>
+<path d="M270.5 40.5 L270.5 60.5 L60.5 60.5 L60.5 120.5" fill="none" fill-opacity="1" stroke="#8a5a00" stroke-width="1" stroke-linejoin="miter"/>
+<line x1="60" y1="112" x2="60" y2="121" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s10-6_an-ending-that-can-be-reached-aB)"/>
+<text x="8" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">Either way the game is over and leaves for DOS.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">In October the name tested here</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">was misspelt and nothing</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">happened. It is put right.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">New: winning is not enough. You</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">must have filled the syringe with</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the antidote, far back in the</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">TERC rooms.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Seen in a run of this save: with the antidote, the head, then the ending loaded by name. The other end: from the source.</text>
+</svg>

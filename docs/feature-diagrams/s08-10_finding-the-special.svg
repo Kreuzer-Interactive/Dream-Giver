@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s08-10_finding-the-special-t">
+<title id="s08-10_finding-the-special-t">From a click to a special (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-10_finding-the-special-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-10_finding-the-special-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-10_finding-the-special-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-10_finding-the-special-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">From a click to a special</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-10_finding-the-special-c)">
+<rect x="96.5" y="4.5" width="128" height="20" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="160" y="17.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#2a2723" text-anchor="middle">Enter on the picture</text>
+<rect x="96.5" y="34.5" width="128" height="20" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="160" y="47.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.2" font-weight="700" fill="#2a2723" text-anchor="middle">the letter under the arrow</text>
+<rect x="76.5" y="66.5" width="168" height="44" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="160" y="78" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#2a2723" text-anchor="middle">does that special fit?</text>
+<text x="160" y="89" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">its key letter is the icon in use</text>
+<text x="160" y="99" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">for Use: the chosen thing is the one asked</text>
+<text x="160" y="109" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">its must-switch is on, its can&#x27;t-switch off</text>
+<rect x="8.5" y="128.5" width="96" height="30" rx="3" fill="#f3f8ee" stroke="#9a958b"/>
+<text x="56" y="140" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#2a2723" text-anchor="middle">yes: do it</text>
+<text x="56" y="151" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">message, switch, extra word</text>
+<rect x="122.5" y="128.5" width="190" height="30" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="217" y="140" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#2a2723" text-anchor="middle">no: the 75 extra spots</text>
+<text x="217" y="151" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.8" fill="#5b564e" text-anchor="middle">each spot at this place names another special</text>
+<rect x="122.5" y="172.5" width="190" height="20" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="217" y="185.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#2a2723" text-anchor="middle">none fits: a stock answer</text>
+<line x1="160" y1="24" x2="160" y2="33" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s08-10_finding-the-special-aB)"/>
+<line x1="160" y1="54" x2="160" y2="65" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s08-10_finding-the-special-aB)"/>
+<line x1="110" y1="110" x2="70" y2="127" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s08-10_finding-the-special-aB)"/>
+<line x1="210" y1="110" x2="216" y2="127" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s08-10_finding-the-special-aB)"/>
+<line x1="216" y1="158" x2="216" y2="171" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s08-10_finding-the-special-aB)"/>
+<path d="M122.5 143.5 L112.5 143.5 L112.5 118.5 L118.5 112.5" fill="none" fill-opacity="1" stroke="#8a5a00" stroke-width="1" stroke-linejoin="miter" stroke-dasharray="3 2"/>
+<text x="6" y="176" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="start">the same test for</text>
+<text x="6" y="187" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="start">every spot found</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">One block of the picture can hold</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">several specials: one in the letter</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">map and more in the list of extra</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">spots.</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">So the same thing can answer</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">differently to Eye, Get and Use,</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">and differently before and after</text>
+<text x="362" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">something has been done.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the source. Seen: on the pile of cards, Get took a card (special 1); Eye then said what the pile was (special 3).</text>
+</svg>

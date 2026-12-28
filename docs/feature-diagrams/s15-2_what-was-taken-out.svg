@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s15-2_what-was-taken-out-t">
+<title id="s15-2_what-was-taken-out-t">What was taken out (Step 15 · 9 Oct 2006 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s15-2_what-was-taken-out-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s15-2_what-was-taken-out-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s15-2_what-was-taken-out-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s15-2_what-was-taken-out-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">What was taken out</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 15 · 9 Oct 2006 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s15-2_what-was-taken-out-c)">
+<text x="10" y="18" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">the joystick</text>
+<text x="118" y="18" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">reading the stick, its three buttons, key j</text>
+<line x1="10.5" y1="24.5" x2="310.5" y2="24.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="37" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">JOY.DAT</text>
+<text x="118" y="37" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">not read, not written</text>
+<line x1="10.5" y1="43.5" x2="310.5" y2="43.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="56" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">key m</text>
+<text x="118" y="56" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">no mouse switch</text>
+<line x1="10.5" y1="62.5" x2="310.5" y2="62.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="75" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">Num Lock</text>
+<text x="118" y="75" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">no longer forced on</text>
+<line x1="10.5" y1="81.5" x2="310.5" y2="81.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="94" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">the figure&#x27;s remarks</text>
+<text x="118" y="94" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">the three lines are switched off</text>
+<line x1="10.5" y1="100.5" x2="310.5" y2="100.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start" font-weight="700">the Saving Stick</text>
+<text x="118" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">any click on the figure opens the menu</text>
+<line x1="10.5" y1="119.5" x2="310.5" y2="119.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="10" y="146" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">Left behind: Space and the right button should step to the next</text>
+<text x="10" y="159" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">icon. They share a variable with the mouse routine, so the icon</text>
+<text x="10" y="172" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">picked depends on how far across the mouse is. Right of dot 80</text>
+<text x="10" y="185" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">it is always the Eye.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The file is 992 lines, 18 fewer</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">than in 1996. A new EXE was</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">made ten minutes after the save,</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">160,806 bytes.</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Measured against April 1995.</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">What the lost save of December</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">1995 already had cannot be told.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the source. Seen in the 2006 EXE: Space pressed twice gave the Eye, where April&#x27;s program would give Open.</text>
+</svg>

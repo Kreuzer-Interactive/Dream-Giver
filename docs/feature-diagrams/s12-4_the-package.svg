@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s12-4_the-package-t">
+<title id="s12-4_the-package-t">The package (Step 12 · 21 Dec 1995 · ARUNNER.EXE)</title>
+<defs>
+<marker id="s12-4_the-package-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s12-4_the-package-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s12-4_the-package-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s12-4_the-package-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">The package</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 12 · 21 Dec 1995 · ARUNNER.EXE</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s12-4_the-package-c)">
+<path d="M8.5 2.5 h110 l10 10 v48 h-120 z" fill="#ffffff" stroke="#9a958b" stroke-width="1"/>
+<path d="M118.5 2.5 v10 h10" fill="none" stroke="#9a958b" stroke-width="1"/>
+<text x="14" y="15" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="10" font-weight="700" fill="#2a2723">DREAM.BAT</text>
+<text x="14" y="29" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">echo off</text>
+<text x="14" y="40.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">arunner</text>
+<text x="14" y="52" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">type notice.txt</text>
+<path d="M8.5 64.5 h110 l10 10 v96 h-120 z" fill="#ffffff" stroke="#9a958b" stroke-width="1"/>
+<path d="M118.5 64.5 v10 h10" fill="none" stroke="#9a958b" stroke-width="1"/>
+<text x="14" y="77" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="10" font-weight="700" fill="#2a2723">INSTALL.BAT</text>
+<text x="14" y="91" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">c:</text>
+<text x="14" y="102.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">cd\</text>
+<text x="14" y="114" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">md dreamg</text>
+<text x="14" y="125.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">cd\dreamg</text>
+<text x="14" y="137" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">a:dream</text>
+<text x="14" y="148.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">type dream to run. (S ...</text>
+<path d="M142.5 6.5 h160 l10 10 v96 h-170 z" fill="#ffffff" stroke="#9a958b" stroke-width="1"/>
+<path d="M302.5 6.5 v10 h10" fill="none" stroke="#9a958b" stroke-width="1"/>
+<text x="148" y="19" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="10" font-weight="700" fill="#2a2723">NOTICE.TXT (shown on leaving)</text>
+<text x="148" y="33" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" xml:space="preserve">You were playing</text>
+<text x="148" y="44.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" xml:space="preserve">the AOL version of DREAM GIVER</text>
+<text x="148" y="56" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" xml:space="preserve">... is Shareware ...</text>
+<text x="148" y="67.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" xml:space="preserve">You will recieve the password</text>
+<text x="148" y="79" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" xml:space="preserve">for the hints for the $10</text>
+<text x="148" y="90.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" xml:space="preserve">donation.</text>
+<text x="142" y="132" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">DREAM1.EXE, 21 Jun 1996: the game folder</text>
+<text x="142" y="145" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">packed to unpack itself, 167 files</text>
+<text x="8" y="182" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">In it: ARUNNER.EXE, 63 rooms, the intro and ending pictures,</text>
+<text x="8" y="194" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">the item sheets, DREAMG.TXT. No source, no saved games.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">What was handed on was a</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">folder, or one file that unpacks</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">into it.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The game is started by a batch</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">file that shows a notice when</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the game ends.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the snapshots. The lines of NOTICE.TXT are picked out of it, spelling as in the file (8 Jun 1995).</text>
+</svg>

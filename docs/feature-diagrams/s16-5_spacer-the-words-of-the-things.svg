@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s16-5_spacer-the-words-of-the-things-t">
+<title id="s16-5_spacer-the-words-of-the-things-t">SPACER.BAS: the words of the things (SPACER.BAS · 25 Sep 1994)</title>
+<defs>
+<marker id="s16-5_spacer-the-words-of-the-things-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s16-5_spacer-the-words-of-the-things-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s16-5_spacer-the-words-of-the-things-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s16-5_spacer-the-words-of-the-things-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">SPACER.BAS: the words of the things</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">SPACER.BAS · 25 Sep 1994</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s16-5_spacer-the-words-of-the-things-c)">
+<text x="12" y="18" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">typed</text>
+<text x="12" y="100" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">after SPACER.BAS</text>
+<rect x="12.5" y="24.5" width="296" height="30" rx="3" fill="#f4f2ec" stroke="#cfcac1"/>
+<text x="17" y="36" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.6" font-weight="400" fill="#5b564e" xml:space="preserve">70,&quot;The card displays the name of one of the subway</text>
+<text x="17" y="47" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.6" font-weight="400" fill="#5b564e" xml:space="preserve">    workers used for identi- fication incase of an accident.&quot;</text>
+<rect x="12.5" y="106.5" width="110" height="86" fill="#0b0c14" stroke="#55596e"/>
+<text x="18" y="118" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9" font-weight="700" fill="#04aa18" xml:space="preserve">The card</text>
+<text x="18" y="128" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9" font-weight="700" fill="#04aa18" xml:space="preserve">displays the</text>
+<text x="18" y="138" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9" font-weight="700" fill="#04aa18" xml:space="preserve">name of one</text>
+<text x="18" y="148" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9" font-weight="700" fill="#04aa18" xml:space="preserve">of the</text>
+<text x="18" y="158" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9" font-weight="700" fill="#04aa18" xml:space="preserve">subway</text>
+<text x="18" y="168" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9" font-weight="700" fill="#04aa18" xml:space="preserve">workers used</text>
+<text x="18" y="178" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9" font-weight="700" fill="#04aa18" xml:space="preserve">for identi-</text>
+<text x="18" y="188" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9" font-weight="700" fill="#04aa18" xml:space="preserve">fication</text>
+<text x="132" y="124" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">every text in OB1.DAT is filled</text>
+<text x="132" y="137" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">out with spaces so that no word</text>
+<text x="132" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">is cut at the end of a line of</text>
+<text x="132" y="163" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.3" fill="#5b564e" text-anchor="start">the panel, 12 letters wide</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The game prints a text in rows of</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">twelve letters, cut wherever they</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">fall. This program reads all the</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">texts of the things, spaces them,</text>
+<text x="362" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">and writes the file back.</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">It is key S of the room editor,</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">lifted out for the one file the</text>
+<text x="362" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">editor does not handle.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">It counts 62 texts; the OB1.DAT that survives has 61, and the program stops on it (seen). The line shown is real.</text>
+</svg>

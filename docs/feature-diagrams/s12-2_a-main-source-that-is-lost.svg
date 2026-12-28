@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s12-2_a-main-source-that-is-lost-t">
+<title id="s12-2_a-main-source-that-is-lost-t">A main source that is lost (Step 12 · 21 Dec 1995 · ARUNNER.EXE)</title>
+<defs>
+<marker id="s12-2_a-main-source-that-is-lost-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s12-2_a-main-source-that-is-lost-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s12-2_a-main-source-that-is-lost-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s12-2_a-main-source-that-is-lost-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">A main source that is lost</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 12 · 21 Dec 1995 · ARUNNER.EXE</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s12-2_a-main-source-that-is-lost-c)">
+<text x="10" y="16" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">what ARUNNER.OBJ asks the libraries for</text>
+<text x="168" y="34" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.4" fill="#5b564e" text-anchor="middle">object file</text>
+<text x="168" y="45" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.4" fill="#5b564e" text-anchor="middle">21 Dec 1995</text>
+<text x="232" y="34" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.4" fill="#5b564e" text-anchor="middle">source</text>
+<text x="232" y="45" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.4" fill="#5b564e" text-anchor="middle">30 Apr 1995</text>
+<text x="290" y="34" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.4" fill="#5b564e" text-anchor="middle">source</text>
+<text x="290" y="45" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.4" fill="#5b564e" text-anchor="middle">9 Oct 2006</text>
+<text x="10" y="64" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#2a2723" text-anchor="start">INT86OLD (the mouse driver)</text>
+<line x1="10.5" y1="70.5" x2="310.5" y2="70.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="168" y="64" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#2a6a2a" text-anchor="middle">yes</text>
+<text x="232" y="64" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#a01818" text-anchor="middle">no</text>
+<text x="290" y="64" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#2a6a2a" text-anchor="middle">yes</text>
+<text x="10" y="84" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#2a2723" text-anchor="start">the PEN function</text>
+<line x1="10.5" y1="90.5" x2="310.5" y2="90.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="168" y="84" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#a01818" text-anchor="middle">no</text>
+<text x="232" y="84" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#2a6a2a" text-anchor="middle">yes</text>
+<text x="290" y="84" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#a01818" text-anchor="middle">no</text>
+<text x="10" y="104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#2a2723" text-anchor="start">STICK and STRIG (joystick)</text>
+<line x1="10.5" y1="110.5" x2="310.5" y2="110.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="168" y="104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#2a6a2a" text-anchor="middle">yes</text>
+<text x="232" y="104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#2a6a2a" text-anchor="middle">yes</text>
+<text x="290" y="104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#a01818" text-anchor="middle">no</text>
+<text x="10" y="124" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#2a2723" text-anchor="start">the figure&#x27;s three remarks</text>
+<line x1="10.5" y1="130.5" x2="310.5" y2="130.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="168" y="124" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#2a6a2a" text-anchor="middle">yes</text>
+<text x="232" y="124" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#2a6a2a" text-anchor="middle">yes</text>
+<text x="290" y="124" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#a01818" text-anchor="middle">no</text>
+<text x="10" y="144" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#2a2723" text-anchor="start">Joy.dat</text>
+<line x1="10.5" y1="150.5" x2="310.5" y2="150.5" stroke="#e6e2d9" stroke-width="0.6" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="168" y="144" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#2a6a2a" text-anchor="middle">yes</text>
+<text x="232" y="144" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#2a6a2a" text-anchor="middle">yes</text>
+<text x="290" y="144" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#a01818" text-anchor="middle">no</text>
+<text x="10" y="176" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">The object file of 21 Dec 1995 fits neither source. It reads</text>
+<text x="10" y="189" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">the mouse as 2006 does and keeps the joystick as April does.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The main part of the compiled</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">game was made from a save of</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">ARUNNER.BAS that is on no disc:</text>
+<text x="362" y="113" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">later than April, with a real</text>
+<text x="362" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">mouse routine in it.</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The source packed beside it is</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">the April one.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Read from the object file and from the two sources compiled here for comparison. Its messages match April&#x27;s.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s06-2_the-running-line-t">
+<title id="s06-2_the-running-line-t">The running line (Step 6 · 5 Oct 1994 · INTRO.BAS)</title>
+<defs>
+<marker id="s06-2_the-running-line-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s06-2_the-running-line-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s06-2_the-running-line-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s06-2_the-running-line-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">The running line</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 6 · 5 Oct 1994 · INTRO.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s06-2_the-running-line-c)">
+<text x="8" y="40" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9" fill="#9a958b" textLength="300" lengthAdjust="spacingAndGlyphs" xml:space="preserve">The year is 2667. The earth has been torn apart by events of</text>
+<rect x="56.5" y="28.5" width="192" height="17" fill="none" stroke="#8a5a00" stroke-width="1.2"/>
+<text x="8" y="40" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9" font-weight="700" fill="#2a2723" textLength="300" lengthAdjust="spacingAndGlyphs" xml:space="preserve">          s 2667. The earth has been torn apart             </text>
+<line x1="252" y1="37" x2="288" y2="37" stroke="#8a5a00" stroke-width="1.2" marker-end="url(#s06-2_the-running-line-aB)"/>
+<text x="152" y="22" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#8a5a00" text-anchor="middle">the window: 38 letters</text>
+<text x="8" y="66" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.8" fill="#5b564e" text-anchor="start">Every tenth of a second the window moves one letter along the</text>
+<text x="8" y="79" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.8" fill="#5b564e" text-anchor="start">sentence and the line is printed again in the same place.</text>
+<text x="8" y="104" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.8" fill="#5b564e" text-anchor="start">It waits a little over a second on the first words, and</text>
+<text x="8" y="117" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.8" fill="#5b564e" text-anchor="start">again when the last word has come in.</text>
+<text x="8" y="146" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.8" fill="#5b564e" text-anchor="start">The picture under it keeps moving all the while.</text>
+</g>
+<rect x="362.5" y="55.5" width="28" height="24" rx="5" fill="#ffffff" stroke="#b9b5ad"/><rect x="363.5" y="76.5" width="26" height="2.5" fill="#d8d4cb"/>
+<text x="376.5" y="71" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="12.5" font-weight="700" fill="#1d1b18" text-anchor="middle">f</text>
+<text x="416" y="67" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Jumps to the end of this</text>
+<text x="416" y="82" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">sentence.</text>
+<rect x="362.5" y="94.5" width="50.375" height="24" rx="5" fill="#ffffff" stroke="#b9b5ad"/><rect x="363.5" y="115.5" width="48.375" height="2.5" fill="#d8d4cb"/>
+<text x="387.688" y="110" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="12.5" font-weight="700" fill="#1d1b18" text-anchor="middle">Space</text>
+<text x="422.375" y="106" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Hurries the line while held</text>
+<text x="422.375" y="121" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">(from the source).</text>
+<rect x="362.5" y="133.5" width="28" height="24" rx="5" fill="#ffffff" stroke="#b9b5ad"/><rect x="363.5" y="154.5" width="26" height="2.5" fill="#d8d4cb"/>
+<text x="376.5" y="149" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="12.5" font-weight="700" fill="#1d1b18" text-anchor="middle">s</text>
+<text x="416" y="149" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Leaves the intro.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Seen in runs of this save: f cut three sentences short; s left for DOS. Whether Space hurried the line could not be told.</text>
+</svg>

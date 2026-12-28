@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 526" width="660" height="526" role="img" aria-labelledby="s08-25_map-of-the-city-t">
+<title id="s08-25_map-of-the-city-t">The city: 45 rooms (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-25_map-of-the-city-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-25_map-of-the-city-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-25_map-of-the-city-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-25_map-of-the-city-c"><rect x="0" y="0" width="620" height="420"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="525" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">The city: 45 rooms</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="621" height="421" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-25_map-of-the-city-c)">
+<line x1="506" y1="389.2" x2="444" y2="389.2" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="506" y1="389.2" x2="568" y2="389.2" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="444" y1="389.2" x2="506" y2="360.4" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="444" y1="389.2" x2="375.8" y2="360.4" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="375.8" y1="360.4" x2="375.8" y2="324.4" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="375.8" y1="324.4" x2="375.8" y2="284.8" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="375.8" y1="324.4" x2="310.7" y2="310" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="375.8" y1="284.8" x2="375.8" y2="238" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="375.8" y1="238" x2="375.8" y2="191.2" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="375.8" y1="238" x2="310.7" y2="220" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="375.8" y1="191.2" x2="313.8" y2="158.8" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="313.8" y1="158.8" x2="245.6" y2="173.2" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="310.7" y1="220" x2="245.6" y2="220" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="245.6" y1="220" x2="245.6" y2="173.2" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="245.6" y1="220" x2="245.6" y2="266.8" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="245.6" y1="220" x2="180.5" y2="284.8" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="245.6" y1="266.8" x2="310.7" y2="310" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="245.6" y1="266.8" x2="180.5" y2="284.8" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="310.7" y1="310" x2="310.7" y2="274" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="180.5" y1="284.8" x2="112.3" y2="284.8" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="112.3" y1="284.8" x2="112.3" y2="248.8" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="112.3" y1="284.8" x2="41" y2="284.8" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="112.3" y1="248.8" x2="41" y2="248.8" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="112.3" y1="248.8" x2="112.3" y2="212.8" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="245.6" y1="173.2" x2="245.6" y2="126.4" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="245.6" y1="173.2" x2="177.4" y2="173.2" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="245.6" y1="126.4" x2="183.6" y2="94" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="245.6" y1="126.4" x2="307.6" y2="94" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="183.6" y1="94" x2="183.6" y2="58" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="183.6" y1="58" x2="121.6" y2="58" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="121.6" y1="58" x2="121.6" y2="22" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="121.6" y1="58" x2="59.6" y2="94" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="59.6" y1="94" x2="59.6" y2="58" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="59.6" y1="58" x2="59.6" y2="22" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="177.4" y1="173.2" x2="177.4" y2="137.2" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="177.4" y1="173.2" x2="112.3" y2="173.2" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="177.4" y1="137.2" x2="112.3" y2="137.2" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="112.3" y1="173.2" x2="41" y2="173.2" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="41" y1="173.2" x2="41" y2="137.2" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="568" y1="389.2" x2="456.4" y2="180.4" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="1.5 3"/>
+<line x1="456.4" y1="180.4" x2="518.4" y2="180.4" stroke="#6f6a60" stroke-width="1.3"/>
+<line x1="518.4" y1="180.4" x2="518.4" y2="144.4" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="518.4" y1="144.4" x2="518.4" y2="108.4" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="518.4" y1="108.4" x2="518.4" y2="72.4" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="518.4" y1="72.4" x2="456.4" y2="72.4" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="518.4" y1="72.4" x2="518.4" y2="36.4" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="518.4" y1="72.4" x2="580.4" y2="72.4" stroke="#8a5a00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<rect x="33.1" y="10.5" width="54" height="24" rx="3" fill="#f0eef8" stroke="#9a958b"/>
+<text x="59.6" y="20" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">TERC4</text>
+<text x="59.6" y="30" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">mixing table</text>
+<rect x="95.1" y="10.5" width="54" height="24" rx="3" fill="#f0eef8" stroke="#9a958b"/>
+<text x="121.6" y="20" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">TERC3</text>
+<text x="121.6" y="30" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">office</text>
+<rect x="33.1" y="46.5" width="54" height="24" rx="3" fill="#f0eef8" stroke="#9a958b"/>
+<text x="59.6" y="56" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">TERC2</text>
+<text x="59.6" y="66" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">secret lab</text>
+<rect x="95.1" y="46.5" width="54" height="24" rx="3" fill="#f0eef8" stroke="#9a958b"/>
+<text x="121.6" y="56" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">TERC5</text>
+<text x="121.6" y="66" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">smashed wall</text>
+<rect x="157.1" y="46.5" width="54" height="24" rx="3" fill="#f0eef8" stroke="#9a958b"/>
+<text x="183.6" y="56" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">TERC1</text>
+<text x="183.6" y="66" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">TERC hall</text>
+<rect x="33.1" y="82.5" width="54" height="24" rx="3" fill="#f0eef8" stroke="#9a958b"/>
+<text x="59.6" y="92" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">TERC6</text>
+<text x="59.6" y="102" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">secret stairs</text>
+<rect x="157.1" y="82.5" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="183.6" y="92" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY14</text>
+<text x="183.6" y="102" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">TERC building</text>
+<rect x="281.1" y="82.5" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="307.6" y="92" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY8</text>
+<text x="307.6" y="102" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">road ends</text>
+<rect x="219.1" y="114.9" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="245.6" y="124.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY16</text>
+<text x="245.6" y="134.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">rising road</text>
+<rect x="287.3" y="147.3" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="313.8" y="156.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY17</text>
+<text x="313.8" y="166.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">police</text>
+<rect x="219.1" y="161.7" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="245.6" y="171.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY15</text>
+<text x="245.6" y="181.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">downtown</text>
+<rect x="349.3" y="179.7" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="375.8" y="189.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY5</text>
+<text x="375.8" y="199.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">beach</text>
+<rect x="14.5" y="125.7" width="54" height="24" rx="3" fill="#eef6ec" stroke="#9a958b"/>
+<text x="41" y="135.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">APAR6</text>
+<text x="41" y="145.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">fine rooms</text>
+<rect x="85.8" y="125.7" width="54" height="24" rx="3" fill="#eef6ec" stroke="#9a958b"/>
+<text x="112.3" y="135.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">APAR3</text>
+<text x="112.3" y="145.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">man in chair</text>
+<rect x="150.9" y="125.7" width="54" height="24" rx="3" fill="#eef6ec" stroke="#9a958b"/>
+<text x="177.4" y="135.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">APAR2</text>
+<text x="177.4" y="145.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">cave-in</text>
+<rect x="14.5" y="161.7" width="54" height="24" rx="3" fill="#eef6ec" stroke="#9a958b"/>
+<text x="41" y="171.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">APAR5</text>
+<text x="41" y="181.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">upper hall</text>
+<rect x="85.8" y="161.7" width="54" height="24" rx="3" fill="#eef6ec" stroke="#9a958b"/>
+<text x="112.3" y="171.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">APAR4</text>
+<text x="112.3" y="181.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">lift</text>
+<rect x="150.9" y="161.7" width="54" height="24" rx="3" fill="#eef6ec" stroke="#9a958b"/>
+<text x="177.4" y="171.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">APAR1</text>
+<text x="177.4" y="181.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">lobby</text>
+<rect x="219.1" y="208.5" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="245.6" y="218" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY12</text>
+<text x="245.6" y="228" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">two clinics</text>
+<rect x="284.2" y="208.5" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="310.7" y="218" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY10</text>
+<text x="310.7" y="228" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">park</text>
+<rect x="349.3" y="226.5" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="375.8" y="236" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY3</text>
+<text x="375.8" y="246" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">tunnel</text>
+<rect x="85.8" y="201.3" width="54" height="24" rx="3" fill="#f6efe4" stroke="#9a958b"/>
+<text x="112.3" y="210.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">WARE5</text>
+<text x="112.3" y="220.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">store room</text>
+<rect x="14.5" y="237.3" width="54" height="24" rx="3" fill="#f6efe4" stroke="#9a958b"/>
+<text x="41" y="246.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">WARE3</text>
+<text x="41" y="256.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">dock</text>
+<rect x="85.8" y="237.3" width="54" height="24" rx="3" fill="#f6efe4" stroke="#9a958b"/>
+<text x="112.3" y="246.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">WARE4</text>
+<text x="112.3" y="256.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">crane</text>
+<rect x="14.5" y="273.3" width="54" height="24" rx="3" fill="#f6efe4" stroke="#9a958b"/>
+<text x="41" y="282.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">WARE2</text>
+<text x="41" y="292.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">office</text>
+<rect x="85.8" y="273.3" width="54" height="24" rx="3" fill="#f6efe4" stroke="#9a958b"/>
+<text x="112.3" y="282.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">WARE1</text>
+<text x="112.3" y="292.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">warehouse</text>
+<rect x="154" y="273.3" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="180.5" y="282.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY4</text>
+<text x="180.5" y="292.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">parking lot</text>
+<rect x="219.1" y="255.3" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="245.6" y="264.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY13</text>
+<text x="245.6" y="274.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">town south</text>
+<rect x="284.2" y="262.5" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="310.7" y="272" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">EAST</text>
+<text x="310.7" y="282" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">in Travel 1</text>
+<rect x="349.3" y="273.3" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="375.8" y="282.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY7</text>
+<text x="375.8" y="292.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">offices</text>
+<rect x="284.2" y="298.5" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="310.7" y="308" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY9</text>
+<text x="310.7" y="318" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">travel agency</text>
+<rect x="349.3" y="312.9" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="375.8" y="322.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY2</text>
+<text x="375.8" y="332.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">street</text>
+<rect x="349.3" y="348.9" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="375.8" y="358.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY1</text>
+<text x="375.8" y="368.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">first street</text>
+<rect x="479.5" y="348.9" width="54" height="24" rx="3" fill="#eef0fa" stroke="#9a958b"/>
+<text x="506" y="358.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">SUB3</text>
+<text x="506" y="368.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">alcove</text>
+<rect x="417.5" y="377.7" width="54" height="24" rx="3" fill="#eef0fa" stroke="#9a958b"/>
+<text x="444" y="387.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">SUB2</text>
+<text x="444" y="397.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">corridor</text>
+<rect x="479.5" y="377.7" width="54" height="24" rx="3" fill="#eef0fa" stroke="#9a958b"/>
+<text x="506" y="387.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">SUB1</text>
+<text x="506" y="397.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">station</text>
+<rect x="541.5" y="377.7" width="54" height="24" rx="3" fill="#eef0fa" stroke="#9a958b"/>
+<text x="568" y="387.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">SUB4</text>
+<text x="568" y="397.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">subway car</text>
+<rect x="491.9" y="24.9" width="54" height="24" rx="3" fill="#f8ecec" stroke="#9a958b"/>
+<text x="518.4" y="34.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">BASE4</text>
+<text x="518.4" y="44.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">screens</text>
+<rect x="429.9" y="60.9" width="54" height="24" rx="3" fill="#f8ecec" stroke="#9a958b"/>
+<text x="456.4" y="70.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">BASE3</text>
+<text x="456.4" y="80.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">the brain</text>
+<rect x="491.9" y="60.9" width="54" height="24" rx="3" fill="#f8ecec" stroke="#9a958b"/>
+<text x="518.4" y="70.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">BASE2</text>
+<text x="518.4" y="80.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">three traps</text>
+<rect x="553.9" y="60.9" width="54" height="24" rx="3" fill="#f8ecec" stroke="#9a958b"/>
+<text x="580.4" y="70.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">BASE5</text>
+<text x="580.4" y="80.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">robot lab</text>
+<rect x="491.9" y="96.9" width="54" height="24" rx="3" fill="#f8ecec" stroke="#9a958b"/>
+<text x="518.4" y="106.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">BUTTON</text>
+<text x="518.4" y="116.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">door code</text>
+<rect x="491.9" y="132.9" width="54" height="24" rx="3" fill="#f8ecec" stroke="#9a958b"/>
+<text x="518.4" y="142.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">BASE1</text>
+<text x="518.4" y="152.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">base door</text>
+<rect x="491.9" y="168.9" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="518.4" y="178.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY11</text>
+<text x="518.4" y="188.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">valley</text>
+<rect x="429.9" y="168.9" width="54" height="24" rx="3" fill="#ffffff" stroke="#9a958b"/>
+<text x="456.4" y="178.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#2a2723" text-anchor="middle">CTY6</text>
+<text x="456.4" y="188.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.4" fill="#5b564e" text-anchor="middle">Mountain Crest</text>
+<rect x="376.8" y="300.9" width="38" height="11" rx="5.5" fill="#8a5a00"/>
+<text x="395.8" y="309.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">dream 1</text>
+<rect x="184.6" y="34.5" width="38" height="11" rx="5.5" fill="#8a5a00"/>
+<text x="203.6" y="42.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">dream 2</text>
+<rect x="519.4" y="156.9" width="38" height="11" rx="5.5" fill="#8a5a00"/>
+<text x="538.4" y="165.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">dream 3</text>
+<rect x="507" y="402.2" width="38" height="11" rx="5.5" fill="#8a5a00"/>
+<text x="526" y="410.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">start</text>
+<rect x="457.4" y="48.9" width="38" height="11" rx="5.5" fill="#8a5a00"/>
+<text x="476.4" y="57.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="7.6" font-weight="700" fill="#ffffff" text-anchor="middle">the end</text>
+<text x="16" y="356" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">solid: a way that is there from the start</text>
+<text x="16" y="370" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">dashed: a way that has to be opened</text>
+<text x="16" y="384" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">dotted: the subway ride</text>
+</g>
+<text x="20" y="498" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the ways out and the specials of the 45 room files. Set out roughly by the compass; not a true plan.</text>
+<text x="20" y="513" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Blue: subway. Brown: warehouse. Green: Skyview apartments. Violet: TERC. Red: the base. White: the streets of Topeka.</text>
+</svg>

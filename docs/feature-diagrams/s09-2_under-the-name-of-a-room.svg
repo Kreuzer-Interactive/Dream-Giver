@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s09-2_under-the-name-of-a-room-t">
+<title id="s09-2_under-the-name-of-a-room-t">Under the name of a room (Step 9 · 12 Oct 1994 · CTY18.DAT)</title>
+<defs>
+<marker id="s09-2_under-the-name-of-a-room-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s09-2_under-the-name-of-a-room-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s09-2_under-the-name-of-a-room-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s09-2_under-the-name-of-a-room-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Under the name of a room</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 9 · 12 Oct 1994 · CTY18.DAT</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s09-2_under-the-name-of-a-room-c)">
+<rect x="10.5" y="14.5" width="300" height="18" rx="2" fill="#ffffff" stroke="#cfcac1"/>
+<text x="16" y="27" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.4" font-weight="700" fill="#2a2723">CTY16.DAT</text>
+<text x="92" y="27" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">a room: the rising road</text>
+<rect x="10.5" y="36.5" width="300" height="18" rx="2" fill="#ffffff" stroke="#cfcac1"/>
+<text x="16" y="49" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.4" font-weight="700" fill="#2a2723">CTY17.DAT</text>
+<text x="92" y="49" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">a room: the police building</text>
+<rect x="10.5" y="58.5" width="300" height="18" rx="2" fill="#fff6dc" stroke="#8a5a00"/>
+<text x="16" y="71" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.4" font-weight="700" fill="#2a2723">CTY18.DAT</text>
+<text x="92" y="71" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">not a room: the ending, a BASIC program</text>
+<rect x="10.5" y="80.5" width="300" height="18" rx="2" fill="#ffffff" stroke="#cfcac1"/>
+<text x="16" y="93" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="9.4" font-weight="700" fill="#2a2723">CTY19.DAT</text>
+<text x="92" y="93" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.4" fill="#5b564e" text-anchor="start">not a room: six lines of riddle (18 Mar 1995)</text>
+<rect x="10.5" y="110.5" width="300" height="30" rx="3" fill="#f4f2ec" stroke="#cfcac1"/>
+<text x="15" y="122" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.8" font-weight="400" fill="#5b564e" xml:space="preserve">205 IF ob(144) = 0 THEN LOCATE 1, 1: PRINT &quot;YOU HAVE WON! YET ...</text>
+<text x="15" y="133" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.8" font-weight="700" fill="#2a2723" xml:space="preserve">RUN &quot;cty18.dat&quot;</text>
+<text x="10" y="156" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">The last line of the game of 21 Nov 1994. A program can be run</text>
+<text x="10" y="169" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">under any file name. Among 63 room files this one does not</text>
+<text x="10" y="182" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#5b564e" text-anchor="start">show: it reads like a way to keep the ending from being found.</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">The rooms of the city are CTY1 to</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">CTY17. The ending was saved as</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">if it were the next one.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">It was not found in the game&#x27;s</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">folders but in the folder the</text>
+<text x="362" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">programs were written in, dated</text>
+<text x="362" y="165" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">12 Oct 1994.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Seen in a run: the game of 21 Nov 1994, played from the saved game of the last room, loaded and ran this file by that name.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s08-05_the-room-file-t">
+<title id="s08-05_the-room-file-t">The room file (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-05_the-room-file-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-05_the-room-file-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-05_the-room-file-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-05_the-room-file-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">The room file</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-05_the-room-file-c)">
+<path d="M8.5 6.5 h294 l10 10 v178 h-304 z" fill="#ffffff" stroke="#9a958b" stroke-width="1"/>
+<path d="M302.5 6.5 v10 h10" fill="none" stroke="#9a958b" stroke-width="1"/>
+<text x="14" y="19" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="10" font-weight="700" fill="#2a2723">SUB1.DAT</text>
+<text x="14" y="33" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">-1</text>
+<text x="14" y="44.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">5.3,5.3,108,32</text>
+<text x="14" y="56" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">5.5,5.5,108,31    ... 5 lines</text>
+<text x="14" y="67.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">&quot;You are standing in  the middle of ...&quot;,</text>
+<text x="14" y="79" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">   &quot;4sub2&quot;,&quot;2sub4&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;</text>
+<text x="14" y="90.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">&quot; yy                                       yy  &quot;</text>
+<text x="14" y="102" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">&quot;yyy                                       yyy &quot;</text>
+<text x="14" y="113.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">   ... 25 lines</text>
+<text x="14" y="125" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">146,86,2</text>
+<text x="14" y="136.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">146,90,2          ... 75 lines</text>
+<text x="14" y="148" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">&quot;&quot;,&quot;You grab theidentifica- tion ...&quot;,&quot;g&quot;,</text>
+<text x="14" y="159.5" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">   0,70,70,&quot;i22invenb&quot;</text>
+<text x="14" y="171" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.6" fill="#5b564e" xml:space="preserve">   ... 30 lines</text>
+<text x="304" y="33" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">when the timeline starts again</text>
+<text x="304" y="45" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">a cell: two times, across, down</text>
+<text x="304" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">the description</text>
+<text x="304" y="80" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">six ways out</text>
+<text x="304" y="103" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">the letter map</text>
+<text x="304" y="138" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">extra spots</text>
+<text x="304" y="161" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.8" fill="#8a5a00" text-anchor="end">a special</text>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">One text file a room, 137 lines,</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">always in this order:</text>
+<text x="362" y="105" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">1 number, 5 cells, the description</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">and 6 ways out, 25 rows of letters,</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">75 extra spots, 30 specials.</text>
+<text x="362" y="157" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Unused cells, spots and specials</text>
+<text x="362" y="172" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">are there too, as zeros and empty</text>
+<text x="362" y="187" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">quotes.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">The lines are from the real SUB1.DAT. The game has 63 such rooms.</text>
+</svg>

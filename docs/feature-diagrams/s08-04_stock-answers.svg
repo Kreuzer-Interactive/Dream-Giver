@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s08-04_stock-answers-t">
+<title id="s08-04_stock-answers-t">When nothing is there (Step 8 · 7 Oct 1994 · ARUNNER.BAS)</title>
+<defs>
+<marker id="s08-04_stock-answers-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s08-04_stock-answers-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s08-04_stock-answers-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s08-04_stock-answers-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">When nothing is there</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 8 · 7 Oct 1994 · ARUNNER.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s08-04_stock-answers-c)">
+<rect x="12.5" y="14.5" width="26" height="16" fill="#0b0c14" stroke="#55596e"/>
+<ellipse cx="25.5" cy="22.5" rx="9" ry="4" fill="#0404ca" stroke="#e6e6f2" stroke-width="1"/>
+<ellipse cx="25.5" cy="22.5" rx="2" ry="2" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="46" y="26" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start">You do not see anything of interest there.</text>
+<line x1="12.5" y1="38.5" x2="308.5" y2="38.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+<rect x="12.5" y="48.5" width="26" height="16" fill="#0b0c14" stroke="#55596e"/>
+<rect x="17" y="54" width="12" height="5" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="28" y="53" width="6" height="3" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="28" y="57" width="5" height="2" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<text x="46" y="60" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start">There is nothing there that you can possibly get.</text>
+<line x1="12.5" y1="72.5" x2="308.5" y2="72.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+<rect x="12.5" y="82.5" width="26" height="16" fill="#0b0c14" stroke="#55596e"/>
+<rect x="19" y="88" width="14" height="6" fill="#e6d6a1" fill-opacity="1" shape-rendering="crispEdges"/>
+<line x1="19.5" y1="88.5" x2="32.5" y2="88.5" stroke="#aa6130" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<rect x="25" y="86" width="2" height="3" fill="#da0418" fill-opacity="1" shape-rendering="crispEdges"/>
+<text x="46" y="94" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start">There is no pratical way to open that.</text>
+<line x1="12.5" y1="106.5" x2="308.5" y2="106.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+<rect x="12.5" y="116.5" width="26" height="16" fill="#0b0c14" stroke="#55596e"/>
+<rect x="16" y="122" width="11" height="5" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="26" y="123" width="6" height="2" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<line x1="32.5" y1="124.5" x2="35.5" y2="124.5" stroke="#18c6c6" stroke-width="1" stroke-linecap="square" shape-rendering="crispEdges"/>
+<text x="46" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start">Pushing on that will not aid you in any way.</text>
+<line x1="12.5" y1="140.5" x2="308.5" y2="140.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+<rect x="12.5" y="150.5" width="26" height="16" fill="#0b0c14" stroke="#55596e"/>
+<rect x="16" y="157" width="20" height="2" fill="#18c6c6" fill-opacity="1" shape-rendering="crispEdges"/>
+<rect x="21" y="155" width="10" height="6" fill="#e2a171" fill-opacity="1" shape-rendering="crispEdges"/>
+<text x="46" y="162" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.6" fill="#2a2723" text-anchor="start">That object is of no particular use there.</text>
+<line x1="12.5" y1="174.5" x2="308.5" y2="174.5" stroke="#e6e2d9" stroke-width="0.7" stroke-linecap="square" shape-rendering="crispEdges"/>
+</g>
+<text x="362" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">A click on a part of the picture</text>
+<text x="362" y="83" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">that has no special for the icon in</text>
+<text x="362" y="98" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">use gets one of five fixed answers.</text>
+<text x="362" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">So every click on the picture says</text>
+<text x="362" y="135" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">something.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">From the source, spelling as in the program. The first and the last were seen in runs.</text>
+</svg>

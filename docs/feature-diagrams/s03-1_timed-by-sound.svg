@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 291" width="660" height="291" role="img" aria-labelledby="s03-1_timed-by-sound-t">
+<title id="s03-1_timed-by-sound-t">Timed by sound, and a way out (Step 3 · 18 Mar 1994 · JOSERH.BAS)</title>
+<defs>
+<marker id="s03-1_timed-by-sound-aA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#ffcf5c"/></marker>
+<marker id="s03-1_timed-by-sound-aB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#8a5a00"/></marker>
+<marker id="s03-1_timed-by-sound-aC" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e8e6df"/></marker>
+<clipPath id="s03-1_timed-by-sound-c"><rect x="0" y="0" width="320" height="200"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="659" height="290" rx="10" fill="#fbfaf7" stroke="#d9d5cc"/>
+<text x="20" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1d1b18">Timed by sound, and a way out</text>
+<text x="640" y="31" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#5f5a52" text-anchor="end">Step 3 · 18 Mar 1994 · JOSERH.BAS</text>
+<rect x="19.5" y="53.5" width="321" height="201" rx="4" fill="#ffffff" stroke="#cfcac1"/>
+<g transform="translate(20 54) scale(1)" clip-path="url(#s03-1_timed-by-sound-c)">
+<text x="12" y="18" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">27 Dec 1993: wait by counting</text>
+<rect x="12.5" y="24.5" width="296" height="30" rx="3" fill="#f4f2ec" stroke="#cfcac1"/>
+<text x="17" y="36" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="700" fill="#2a2723" xml:space="preserve">PUT (i, 30), a, XOR: FOR d = 1 TO 150: NEXT d</text>
+<text x="17" y="47" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="400" fill="#5b564e" xml:space="preserve">PUT (i, 30), a, XOR</text>
+<text x="12" y="72" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">18 Mar 1994: wait by a note too high to hear</text>
+<rect x="12.5" y="78.5" width="296" height="30" rx="3" fill="#f4f2ec" stroke="#cfcac1"/>
+<text x="17" y="90" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.6" font-weight="700" fill="#2a2723" xml:space="preserve">PUT (i, 30), a, XOR: FOR d = 1 TO 10: SOUND 32676, .1: NEXT d</text>
+<text x="17" y="101" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="7.6" font-weight="400" fill="#5b564e" xml:space="preserve">PUT (i, 30), a, XOR</text>
+<text x="12" y="126" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2a2723" text-anchor="start" font-weight="700">added at the top and the bottom</text>
+<rect x="12.5" y="132.5" width="296" height="63" rx="3" fill="#f4f2ec" stroke="#cfcac1"/>
+<text x="17" y="144" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="700" fill="#2a2723" xml:space="preserve">KEY 16, CHR$(0) + CHR$(1): ON KEY(16) GOSUB 100</text>
+<text x="17" y="155" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="700" fill="#2a2723" xml:space="preserve">ON ERROR GOTO 100</text>
+<text x="17" y="166" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="400" fill="#5b564e" xml:space="preserve">...</text>
+<text x="17" y="177" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="700" fill="#2a2723" xml:space="preserve">SYSTEM</text>
+<text x="17" y="188" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="8.2" font-weight="400" fill="#5b564e" xml:space="preserve">100 SYSTEM</text>
+</g>
+<rect x="362.5" y="55.5" width="36.625" height="24" rx="5" fill="#ffffff" stroke="#b9b5ad"/><rect x="363.5" y="76.5" width="34.625" height="2.5" fill="#d8d4cb"/>
+<text x="380.812" y="71" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="12.5" font-weight="700" fill="#1d1b18" text-anchor="middle">Esc</text>
+<text x="416" y="67" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">Leaves the logo at once</text>
+<text x="416" y="82" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">(from the source).</text>
+<text x="362" y="114" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">A sound lasts the same time on any</text>
+<text x="362" y="129" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">computer, so the logo now runs at</text>
+<text x="362" y="144" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">one speed everywhere.</text>
+<text x="362" y="166" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">It ends by leaving BASIC, and so</text>
+<text x="362" y="181" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">does any error. That is what a</text>
+<text x="362" y="196" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">program started from a batch file</text>
+<text x="362" y="211" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#33302c">needs.</text>
+<text x="20" y="278" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#5f5a52">Seen in the runs: the whole of this save took four and a half seconds; the whole December save under half a second.</text>
+</svg>
