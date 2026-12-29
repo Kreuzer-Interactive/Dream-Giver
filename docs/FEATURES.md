@@ -753,7 +753,7 @@ the head of 30 Aug, the ending panels of 28 Sep to 9 Oct. The room texts were wo
 
 ## The room editor's page, checked against the game
 
-The Create page ([its page](https://github.com/Kreuzer-Interactive/Create/blob/main/docs/FEATURES.md), steps 6 to 8) describes the editor that made these rooms. Set against what the game does:
+The Create page (steps 6 to 8) describes the editor that made these rooms. Set against what the game does:
 
 - **Confirmed: the picture with five cells down its right edge.** The game takes the block apart exactly so: the picture
   179 by 99, the cells 19 wide, the first 18 high and the others 19.
